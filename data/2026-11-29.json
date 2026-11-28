@@ -1,0 +1,821 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T03:18:55.687820+08:00",
+  "count": 24,
+  "scan": {
+    "mode": "full",
+    "complete_scan": false,
+    "global": [
+      {
+        "source": "album_new",
+        "area": "ALL",
+        "pages_scanned": 17,
+        "page_size": 30,
+        "reported_total": 500,
+        "final_offset": 510,
+        "target_count": 4,
+        "short_pages": 0,
+        "repeated_pages": 0,
+        "complete_scan": true,
+        "incomplete_reason": null,
+        "method": "GET"
+      },
+      {
+        "source": "album_new",
+        "area": "ZH",
+        "pages_scanned": 17,
+        "page_size": 30,
+        "reported_total": 500,
+        "final_offset": 510,
+        "target_count": 1,
+        "short_pages": 0,
+        "repeated_pages": 0,
+        "complete_scan": true,
+        "incomplete_reason": null,
+        "method": "GET"
+      },
+      {
+        "source": "album_new",
+        "area": "EA",
+        "pages_scanned": 17,
+        "page_size": 30,
+        "reported_total": 500,
+        "final_offset": 510,
+        "target_count": 1,
+        "short_pages": 0,
+        "repeated_pages": 0,
+        "complete_scan": true,
+        "incomplete_reason": null,
+        "method": "GET"
+      },
+      {
+        "source": "album_new",
+        "area": "KR",
+        "pages_scanned": 17,
+        "page_size": 30,
+        "reported_total": 500,
+        "final_offset": 510,
+        "target_count": 0,
+        "short_pages": 0,
+        "repeated_pages": 0,
+        "complete_scan": true,
+        "incomplete_reason": null,
+        "method": "GET"
+      },
+      {
+        "source": "album_new",
+        "area": "JP",
+        "pages_scanned": 17,
+        "page_size": 30,
+        "reported_total": 500,
+        "final_offset": 510,
+        "target_count": 2,
+        "short_pages": 0,
+        "repeated_pages": 0,
+        "complete_scan": true,
+        "incomplete_reason": null,
+        "method": "GET"
+      },
+      {
+        "source": "top_album",
+        "area": "ALL",
+        "year": 2026,
+        "month": 11,
+        "pages_scanned": 2,
+        "page_size": 30,
+        "reported_total": null,
+        "final_offset": 30,
+        "target_count": 0,
+        "repeated_pages": 1,
+        "complete_scan": false,
+        "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
+      },
+      {
+        "source": "top_album",
+        "area": "ZH",
+        "year": 2026,
+        "month": 11,
+        "pages_scanned": 2,
+        "page_size": 30,
+        "reported_total": null,
+        "final_offset": 30,
+        "target_count": 0,
+        "repeated_pages": 1,
+        "complete_scan": false,
+        "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
+      },
+      {
+        "source": "top_album",
+        "area": "EA",
+        "year": 2026,
+        "month": 11,
+        "pages_scanned": 2,
+        "page_size": 30,
+        "reported_total": null,
+        "final_offset": 30,
+        "target_count": 0,
+        "repeated_pages": 1,
+        "complete_scan": false,
+        "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
+      },
+      {
+        "source": "top_album",
+        "area": "KR",
+        "year": 2026,
+        "month": 11,
+        "pages_scanned": 2,
+        "page_size": 30,
+        "reported_total": null,
+        "final_offset": 30,
+        "target_count": 0,
+        "repeated_pages": 1,
+        "complete_scan": false,
+        "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
+      },
+      {
+        "source": "top_album",
+        "area": "JP",
+        "year": 2026,
+        "month": 11,
+        "pages_scanned": 2,
+        "page_size": 30,
+        "reported_total": null,
+        "final_offset": 30,
+        "target_count": 0,
+        "repeated_pages": 1,
+        "complete_scan": false,
+        "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
+      }
+    ],
+    "va_rescue": {
+      "source": "va_search_rescue",
+      "terms": [
+        "Various Artists",
+        "V.A.",
+        "华语群星"
+      ],
+      "queries_ok": 9,
+      "search_candidates": 744,
+      "verified_target_count": 3,
+      "errors": []
+    },
+    "reference_candidate_pool": {
+      "artists": 2262,
+      "artist_meta": {
+        "method": "GET",
+        "limit": 500,
+        "count": 2262,
+        "server_count": 2262,
+        "end_reason": "server_count_reached",
+        "complete_confirmed": true,
+        "had_repeat": false,
+        "error": null,
+        "saved_at": 1795891475.1235006,
+        "source": "live"
+      },
+      "relations": 87356,
+      "new_album_candidates": 50,
+      "unique_albums": 39771,
+      "detail_success": 39770,
+      "detail_errors": 1,
+      "detail_mismatch": 0,
+      "date_hit_albums": 1153,
+      "verify_artists": 719,
+      "owned_failures": 0,
+      "external_hits": 388,
+      "new_release_hits": 81,
+      "complete_candidate_pool": true,
+      "artist_failures": 0
+    },
+    "unique_album_count": 24
+  },
+  "albums": [
+    {
+      "id": 410805961,
+      "name": "紙吹雪のダンス (feat. 初音ミク)",
+      "artists": [
+        {
+          "id": "47026954",
+          "name": "エグゼチューン"
+        }
+      ],
+      "artist_names": [
+        "エグゼチューン"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "EXETUNE",
+      "pic_url": "https://p4.music.126.net/Md6eQ9-rCWBCVIpdCX9iOw==/109951174311023866.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=410805961"
+    },
+    {
+      "id": 410620901,
+      "name": "相见恨早",
+      "artists": [
+        {
+          "id": 6652,
+          "name": "周传雄"
+        }
+      ],
+      "artist_names": [
+        "周传雄"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "索尼音乐",
+      "pic_url": "https://p4.music.126.net/_eWcq9m34FFC2ltvV8U68A==/109951174306357754.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=410620901"
+    },
+    {
+      "id": 411046395,
+      "name": "波の狭間 (feat. 重音テト)",
+      "artists": [],
+      "artist_names": [
+        "Wisca"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "Wisca",
+      "pic_url": "https://p3.music.126.net/UG_VqWe7gCiyUu2bwJtRmQ==/109951174317831451.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=411046395"
+    },
+    {
+      "id": 407389479,
+      "name": "求婚してくる弟子が弱すぎる",
+      "artists": [
+        {
+          "id": "123471549",
+          "name": "kei"
+        },
+        {
+          "id": "159692",
+          "name": "初音ミク"
+        },
+        {
+          "id": "1141075",
+          "name": "重音テト"
+        }
+      ],
+      "artist_names": [
+        "kei",
+        "初音ミク",
+        "重音テト"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "Kei",
+      "pic_url": "https://p3.music.126.net/N0Igwp3ceUkeHs4OsJOLog==/109951174214192607.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=407389479"
+    },
+    {
+      "id": 408779003,
+      "name": "反照は背理",
+      "artists": [
+        {
+          "id": "122985498",
+          "name": "millsage"
+        }
+      ],
+      "artist_names": [
+        "millsage"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "ブシロードミュージック",
+      "pic_url": "https://p4.music.126.net/twXi4SCBs1adJwaCZGZQ8w==/109951174254452577.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=408779003"
+    },
+    {
+      "id": 405758331,
+      "name": "午前0時のジャズラウンジ ～照明を落として楽しむ大人のリラックスBGM～",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 32,
+      "company": "Silent Harbor Studio",
+      "pic_url": "https://p3.music.126.net/5sPNPELKJXwn6sqrAwNCEA==/109951174160222872.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=405758331"
+    },
+    {
+      "id": 411044453,
+      "name": "プロトディスコ (feat. 重音テト) [Cover]",
+      "artists": [
+        {
+          "id": "97270985",
+          "name": "あおのすみか"
+        }
+      ],
+      "artist_names": [
+        "あおのすみか"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "Ao no Sumika",
+      "pic_url": "https://p4.music.126.net/K5KBj0TA3cCd_N-nqWp9dw==/109951174317785511.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=411044453"
+    },
+    {
+      "id": 411759519,
+      "name": "チャイナタウンでおやすみ",
+      "artists": [
+        {
+          "id": 131351051,
+          "name": "Francis"
+        }
+      ],
+      "artist_names": [
+        "Francis"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "纳吉音 Negia Entertainment",
+      "pic_url": "https://p4.music.126.net/hdzBZ4ndbiXeXVqKTK1fFA==/109951174276306003.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=411759519"
+    },
+    {
+      "id": 411549418,
+      "name": "With Miku",
+      "artists": [
+        {
+          "id": "97580512",
+          "name": "I・G"
+        }
+      ],
+      "artist_names": [
+        "I・G"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 11,
+      "company": "I.G",
+      "pic_url": "https://p4.music.126.net/WVMgFOtW4fCiPlTzYrEBsA==/109951174335258249.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=411549418"
+    },
+    {
+      "id": 411042457,
+      "name": "WAKE ME DOWN (feat. 重音テト)",
+      "artists": [
+        {
+          "id": "130472674",
+          "name": "小川 拓"
+        }
+      ],
+      "artist_names": [
+        "小川 拓"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "Ogawa takumi",
+      "pic_url": "https://p4.music.126.net/Tfyu_SxtBs03azC6TQZ5JQ==/109951174317738160.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=411042457"
+    },
+    {
+      "id": 410488836,
+      "name": "UNDER",
+      "artists": [
+        {
+          "id": "50818167",
+          "name": "AKworks"
+        }
+      ],
+      "artist_names": [
+        "AKworks"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 10,
+      "company": "AKworks",
+      "pic_url": "https://p4.music.126.net/bu2Q6oMmpnUuiqzPh_3vKw==/109951174303555290.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=410488836"
+    },
+    {
+      "id": 410517995,
+      "name": "Suture Girls Vibes",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 19,
+      "company": "Various Artists",
+      "pic_url": "https://p4.music.126.net/NoynbGI32lPC6HCN-wUcRg==/109951174304210085.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=410517995"
+    },
+    {
+      "id": 410759286,
+      "name": "Superimposed Layers",
+      "artists": [
+        {
+          "id": "58750020",
+          "name": "Strauctep"
+        }
+      ],
+      "artist_names": [
+        "Strauctep"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 2,
+      "company": "AROS Music",
+      "pic_url": "https://p3.music.126.net/paJjkgpxip-Ti_Lc_0ZSkQ==/109951174310037826.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=410759286"
+    },
+    {
+      "id": 412251852,
+      "name": "SMOOTH&MORNING FIRST TIME LOVE SONGS",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 26,
+      "company": "Various Artists",
+      "pic_url": "https://p3.music.126.net/ai1dBS0Sq-EjVSVP1obbKg==/109951174352333989.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=412251852"
+    },
+    {
+      "id": 412412649,
+      "name": "Rich Baby Diddy",
+      "artists": [
+        {
+          "id": 121983613,
+          "name": "66 God"
+        },
+        {
+          "id": 121654878,
+          "name": "Bigkitty"
+        }
+      ],
+      "artist_names": [
+        "66 God",
+        "Bigkitty"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/eeV5os--cVoGvkj1ARaRMg==/109951174357936039.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=412412649"
+    },
+    {
+      "id": 412378830,
+      "name": "Red Camellia",
+      "artists": [
+        {
+          "id": "48986071",
+          "name": "Dubrrah"
+        },
+        {
+          "id": "1141075",
+          "name": "重音テト"
+        },
+        {
+          "id": "96494974",
+          "name": "RESOLVERS"
+        }
+      ],
+      "artist_names": [
+        "Dubrrah",
+        "重音テト",
+        "RESOLVERS"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "RESOLVERS",
+      "pic_url": "https://p3.music.126.net/_8RigLD_9b7FF8lthRbQUA==/109951174357068943.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=412378830"
+    },
+    {
+      "id": 409849482,
+      "name": "Protagonist Recordings Monthly Cuts: November'26",
+      "artists": [
+        {
+          "id": "49260160",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 12,
+      "company": "Protagonist Recordings",
+      "pic_url": "https://p3.music.126.net/y06xcf-bUSiPQr_5T08RXw==/109951174282195131.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=409849482"
+    },
+    {
+      "id": 410286316,
+      "name": "Ja Da/You’ll Find Old Dixieland in France (Remastered 2026 in Super Stereo)",
+      "artists": [
+        {
+          "id": "49260160",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "Good Gold Records",
+      "pic_url": "https://p4.music.126.net/LTZPf1Nf9Ub-41Wa9FHgJA==/109951174298070599.jpg",
+      "sub_type": "Remix",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=410286316"
+    },
+    {
+      "id": 409849502,
+      "name": "Golden Beach",
+      "artists": [
+        {
+          "id": "49260160",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 15,
+      "company": "Compressor Recordings",
+      "pic_url": "https://p3.music.126.net/nh96KpGwUmcNYmMX_0TiUg==/109951174282186997.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=409849502"
+    },
+    {
+      "id": 410282876,
+      "name": "Cosmic Symphony, vol.2",
+      "artists": [
+        {
+          "id": "49260160",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 20,
+      "company": "Space Music",
+      "pic_url": "https://p4.music.126.net/zfVeAFhR-pThpITJ5c_ljA==/109951174298000214.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=410282876"
+    },
+    {
+      "id": 412366281,
+      "name": "Corazón Travieso (feat. 重音テト)",
+      "artists": [
+        {
+          "id": "125320003",
+          "name": "森江 昌彰"
+        }
+      ],
+      "artist_names": [
+        "森江 昌彰"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 1,
+      "company": "Masaaki Morie",
+      "pic_url": "https://p4.music.126.net/qOpeZMYt1nseboA_Jv6O1w==/109951174356564744.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=412366281"
+    },
+    {
+      "id": 407950848,
+      "name": "Carmine Weather",
+      "artists": [
+        {
+          "id": "49260160",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 13,
+      "company": "House Groove Six",
+      "pic_url": "https://p3.music.126.net/iGw4BgGC98GEIR6KsdvT2Q==/109951174228306624.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=407950848"
+    },
+    {
+      "id": 408641606,
+      "name": "ALTERCORE Lux",
+      "artists": [],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 8,
+      "company": "CONNEMO",
+      "pic_url": "https://p3.music.126.net/bV4sJOrkwi6ZnlV-AeFCHw==/109951174249533910.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=408641606"
+    },
+    {
+      "id": 412622965,
+      "name": "\"A Valley of Frost: Bach, Beethoven & more\"",
+      "artists": [
+        {
+          "id": "31197139",
+          "name": "George frideric Handel"
+        },
+        {
+          "id": "231393",
+          "name": "Pyotr Ilyich Tchaikovsky"
+        },
+        {
+          "id": "29976",
+          "name": "Claude Debussy"
+        },
+        {
+          "id": "38731",
+          "name": "Ludwig van Beethoven"
+        },
+        {
+          "id": "804174",
+          "name": "Wolfgang Amadeus Mozart"
+        },
+        {
+          "id": "39435",
+          "name": "Maurice Ravel"
+        },
+        {
+          "id": "123521",
+          "name": "Erik Satie"
+        },
+        {
+          "id": "33258",
+          "name": "Edvard Grieg"
+        },
+        {
+          "id": "130021",
+          "name": "Robert Schumann"
+        },
+        {
+          "id": "60942",
+          "name": "Johannes Brahms"
+        },
+        {
+          "id": "33737",
+          "name": "Frédéric François Chopin"
+        },
+        {
+          "id": "28510",
+          "name": "Antonio Vivaldi"
+        },
+        {
+          "id": "36490",
+          "name": "Johann Sebastian Bach"
+        }
+      ],
+      "artist_names": [
+        "George frideric Handel",
+        "Pyotr Ilyich Tchaikovsky",
+        "Claude Debussy",
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Maurice Ravel",
+        "Erik Satie",
+        "Edvard Grieg",
+        "Robert Schumann",
+        "Johannes Brahms",
+        "Frédéric François Chopin",
+        "Antonio Vivaldi",
+        "Johann Sebastian Bach"
+      ],
+      "publish_time": 1795881600000,
+      "publish_date": "2026-11-29",
+      "size": 77,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p3.music.126.net/19haYre3l0GFR0bjx_J78g==/109951174367056372.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=412622965"
+    }
+  ]
+}
