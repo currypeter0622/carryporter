@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T03:36:31.558356+08:00",
-  "count": 34,
+  "generated_at": "2026-12-13T11:08:05.145909+08:00",
+  "count": 36,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -13,7 +13,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 6,
+        "target_count": 7,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -27,7 +27,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 3,
+        "target_count": 4,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -99,7 +99,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 1,
+        "target_count": 2,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -155,9 +155,11 @@
         "华语群星"
       ],
       "queries_ok": 9,
-      "search_candidates": 725,
+      "search_candidates": 727,
       "verified_target_count": 14,
-      "errors": []
+      "errors": [
+        "华语群星: /search 请求失败：/search GET/POST 405"
+      ]
     },
     "reference_candidate_pool": {
       "artists": 2276,
@@ -170,24 +172,24 @@
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1797102646.8093143,
+        "saved_at": 1797129460.7502625,
         "source": "live"
       },
-      "relations": 88091,
-      "new_album_candidates": 57,
-      "unique_albums": 40259,
-      "detail_success": 40258,
+      "relations": 88095,
+      "new_album_candidates": 60,
+      "unique_albums": 40268,
+      "detail_success": 40267,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1248,
-      "verify_artists": 663,
+      "date_hit_albums": 1255,
+      "verify_artists": 666,
       "owned_failures": 0,
-      "external_hits": 450,
-      "new_release_hits": 94,
+      "external_hits": 452,
+      "new_release_hits": 99,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 34
+    "unique_album_count": 36
   },
   "albums": [
     {
@@ -234,7 +236,7 @@
       "publish_date": "2026-12-13",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/cn0CWXZX41qJHkrXatt9_w==/109951174443188493.jpg",
+      "pic_url": "https://p4.music.126.net/cn0CWXZX41qJHkrXatt9_w==/109951174443188493.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -429,6 +431,29 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=411570340"
+    },
+    {
+      "id": 415089919,
+      "name": "听，谁在唱歌2 第十期",
+      "artists": [
+        {
+          "id": 99713266,
+          "name": "听，谁在唱歌2"
+        }
+      ],
+      "artist_names": [
+        "听，谁在唱歌2"
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 9,
+      "company": "看东方（上海）传媒有限公司",
+      "pic_url": "https://p3.music.126.net/_Gl-M0TtBevke7GztsRxYw==/109951174441696744.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415089919"
     },
     {
       "id": 411568793,
@@ -686,6 +711,29 @@
       "url": "https://music.163.com/#/album?id=415270164"
     },
     {
+      "id": 414691238,
+      "name": "Не спеши, задержись",
+      "artists": [
+        {
+          "id": "13658686",
+          "name": "Rekon"
+        }
+      ],
+      "artist_names": [
+        "Rekon"
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 1,
+      "company": "SFEROOM",
+      "pic_url": "https://p3.music.126.net/aWc_0FgWm2X_HYoAlUskJw==/109951174430364502.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414691238"
+    },
+    {
       "id": 415312445,
       "name": "Spellbye",
       "artists": [
@@ -752,7 +800,7 @@
       "publish_date": "2026-12-13",
       "size": 1,
       "company": "Nafia x BIG TMRW x 华纳音乐",
-      "pic_url": "https://p3.music.126.net/G1xUugGkYDWHjRjQENg_oA==/109951174441657190.jpg",
+      "pic_url": "https://p4.music.126.net/G1xUugGkYDWHjRjQENg_oA==/109951174441657190.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
