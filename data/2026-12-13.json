@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T11:08:05.145909+08:00",
-  "count": 36,
+  "generated_at": "2026-12-13T14:41:30.564121+08:00",
+  "count": 46,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -13,7 +13,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 7,
+        "target_count": 9,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -41,7 +41,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 1,
+        "target_count": 2,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -55,7 +55,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 0,
+        "target_count": 1,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -127,7 +127,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 0,
+        "target_count": 1,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -155,11 +155,9 @@
         "华语群星"
       ],
       "queries_ok": 9,
-      "search_candidates": 727,
-      "verified_target_count": 14,
-      "errors": [
-        "华语群星: /search 请求失败：/search GET/POST 405"
-      ]
+      "search_candidates": 728,
+      "verified_target_count": 16,
+      "errors": []
     },
     "reference_candidate_pool": {
       "artists": 2276,
@@ -172,26 +170,95 @@
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1797129460.7502625,
+        "saved_at": 1797142280.1884737,
         "source": "live"
       },
-      "relations": 88095,
-      "new_album_candidates": 60,
-      "unique_albums": 40268,
-      "detail_success": 40267,
+      "relations": 88097,
+      "new_album_candidates": 64,
+      "unique_albums": 40270,
+      "detail_success": 40269,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1255,
+      "date_hit_albums": 1257,
       "verify_artists": 666,
       "owned_failures": 0,
-      "external_hits": 452,
-      "new_release_hits": 99,
+      "external_hits": 451,
+      "new_release_hits": 106,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 36
+    "unique_album_count": 46
   },
   "albums": [
+    {
+      "id": 414884942,
+      "name": "크리스마스 일기(It’s Christmas!)",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 2,
+      "company": "Dumin, Leeminjun, ShinJaekwon, minsuiee, ChunHyeRyung, KimDoeun, ParkSoyeon",
+      "pic_url": "https://p3.music.126.net/8igX-BbGMMn_tpnqmwlG7Q==/109951174435354764.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414884942"
+    },
+    {
+      "id": 413458192,
+      "name": "친절한 선주씨 OST Special",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 27,
+      "company": "BUDA K",
+      "pic_url": "https://p3.music.126.net/BU5fzFDoyZmsc1xpmCWgPw==/109951174390957284.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=413458192"
+    },
+    {
+      "id": 413011721,
+      "name": "듀파모 메리 크리스마스 캐롤",
+      "artists": [
+        {
+          "id": 121493030,
+          "name": "듀파모 (DUPAMO)"
+        }
+      ],
+      "artist_names": [
+        "듀파모 (DUPAMO)"
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 2,
+      "company": "Kakao Entertainment Corp.",
+      "pic_url": "https://p3.music.126.net/S6BtY8Cs0YpbJVT77z_Qnw==/109951174380026903.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=413011721"
+    },
     {
       "id": 413940909,
       "name": "雨宿り (feat. 初音ミク) [2026 Remaster]",
@@ -270,6 +337,52 @@
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=410780602"
+    },
+    {
+      "id": 415330017,
+      "name": "灵魂要出笼！",
+      "artists": [
+        {
+          "id": "99543512",
+          "name": "段落雪"
+        }
+      ],
+      "artist_names": [
+        "段落雪"
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/DEaDiU6J6NB89biim6OTcA==/109951174453815704.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415330017"
+    },
+    {
+      "id": 415296949,
+      "name": "水色",
+      "artists": [
+        {
+          "id": "48807234",
+          "name": "GNAW一号机"
+        }
+      ],
+      "artist_names": [
+        "GNAW一号机"
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p4.music.126.net/SKAC3oJUR6IMZvgFfSOMxg==/109951174451749787.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415296949"
     },
     {
       "id": 411574179,
@@ -448,7 +561,7 @@
       "publish_date": "2026-12-13",
       "size": 9,
       "company": "看东方（上海）传媒有限公司",
-      "pic_url": "https://p3.music.126.net/_Gl-M0TtBevke7GztsRxYw==/109951174441696744.jpg",
+      "pic_url": "https://p4.music.126.net/_Gl-M0TtBevke7GztsRxYw==/109951174441696744.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -502,6 +615,29 @@
       "url": "https://music.163.com/#/album?id=411566640"
     },
     {
+      "id": 415390370,
+      "name": "于星光间远航",
+      "artists": [
+        {
+          "id": "57281281",
+          "name": "3xg233"
+        }
+      ],
+      "artist_names": [
+        "3xg233"
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 2,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/uVWasdrFMJEHrTDg8Cb8iw==/109951174454538697.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415390370"
+    },
+    {
       "id": 415296775,
       "name": "东方既白",
       "artists": [
@@ -545,7 +681,7 @@
       "publish_date": "2026-12-13",
       "size": 1,
       "company": "",
-      "pic_url": "https://p4.music.126.net/DYEDfoBsD46WjRywi0DhJg==/109951174441509665.jpg",
+      "pic_url": "https://p3.music.126.net/DYEDfoBsD46WjRywi0DhJg==/109951174441509665.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -734,6 +870,53 @@
       "url": "https://music.163.com/#/album?id=414691238"
     },
     {
+      "id": 415004679,
+      "name": "sketchpad!! ♬˚.★",
+      "artists": [
+        {
+          "id": "53430017",
+          "name": "AQUASINE"
+        }
+      ],
+      "artist_names": [
+        "AQUASINE",
+        "Silentroom"
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 1,
+      "company": "AQUASINE",
+      "pic_url": "https://p4.music.126.net/p--rutaO2MLzbveYvHD71w==/109951174439806806.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415004679"
+    },
+    {
+      "id": 415296976,
+      "name": "Xterfusion（XXXX Edit）",
+      "artists": [
+        {
+          "id": "124058510",
+          "name": "Supe Rstart"
+        }
+      ],
+      "artist_names": [
+        "Supe Rstart"
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/Q6gJKAA0UVfuHr55-HCrMA==/109951174451809144.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415296976"
+    },
+    {
       "id": 415312445,
       "name": "Spellbye",
       "artists": [
@@ -800,12 +983,45 @@
       "publish_date": "2026-12-13",
       "size": 1,
       "company": "Nafia x BIG TMRW x 华纳音乐",
-      "pic_url": "https://p4.music.126.net/G1xUugGkYDWHjRjQENg_oA==/109951174441657190.jpg",
+      "pic_url": "https://p3.music.126.net/G1xUugGkYDWHjRjQENg_oA==/109951174441657190.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415084356"
+    },
+    {
+      "id": 414988309,
+      "name": "Island Of You",
+      "artists": [
+        {
+          "id": 12403052,
+          "name": "Dept"
+        },
+        {
+          "id": 55509277,
+          "name": "Lilly Choi"
+        },
+        {
+          "id": 56425879,
+          "name": "Oh Yun"
+        }
+      ],
+      "artist_names": [
+        "Dept",
+        "Lilly Choi",
+        "Oh Yun"
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 28,
+      "company": "unikorn union",
+      "pic_url": "https://p4.music.126.net/zQ25sl93uoCaV5Z9sMsC8A==/109951174439352757.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414988309"
     },
     {
       "id": 413942613,
@@ -973,6 +1189,29 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=412411226"
+    },
+    {
+      "id": 413371644,
+      "name": "Conversas - Álbum De Compositor Vol. 2",
+      "artists": [
+        {
+          "id": "49260160",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797091200000,
+      "publish_date": "2026-12-13",
+      "size": 14,
+      "company": "ARTcontato",
+      "pic_url": "https://p3.music.126.net/llyMpKIJVbNb6RJ5srGF5Q==/109951174388705191.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=413371644"
     },
     {
       "id": 415090958,
