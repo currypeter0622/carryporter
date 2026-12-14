@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T03:16:13.528767+08:00",
-  "count": 71,
+  "generated_at": "2026-12-14T10:59:24.144076+08:00",
+  "count": 74,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -13,7 +13,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 24,
+        "target_count": 26,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -27,7 +27,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 10,
+        "target_count": 12,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -99,7 +99,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 8,
+        "target_count": 10,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -155,41 +155,69 @@
         "华语群星"
       ],
       "queries_ok": 9,
-      "search_candidates": 734,
+      "search_candidates": 736,
       "verified_target_count": 13,
       "errors": []
     },
     "reference_candidate_pool": {
-      "artists": 2277,
+      "artists": 2278,
       "artist_meta": {
         "method": "GET",
         "limit": 500,
-        "count": 2277,
-        "server_count": 2277,
+        "count": 2278,
+        "server_count": 2278,
         "end_reason": "server_count_reached",
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1797187517.1105683,
+        "saved_at": 1797215078.0139587,
         "source": "live"
       },
-      "relations": 88150,
-      "new_album_candidates": 61,
-      "unique_albums": 40289,
-      "detail_success": 40288,
+      "relations": 88160,
+      "new_album_candidates": 63,
+      "unique_albums": 40288,
+      "detail_success": 40287,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1251,
-      "verify_artists": 672,
+      "date_hit_albums": 1252,
+      "verify_artists": 673,
       "owned_failures": 0,
       "external_hits": 454,
-      "new_release_hits": 95,
+      "new_release_hits": 97,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 71
+    "unique_album_count": 74
   },
   "albums": [
+    {
+      "id": 415272713,
+      "name": "kiss me maybe (诱吻)",
+      "artists": [
+        {
+          "id": 57539469,
+          "name": "Max李玄"
+        },
+        {
+          "id": 100001457,
+          "name": "PanT"
+        }
+      ],
+      "artist_names": [
+        "Max李玄",
+        "PanT"
+      ],
+      "publish_time": 1797213600000,
+      "publish_date": "2026-12-14",
+      "size": 2,
+      "company": "华纳音乐",
+      "pic_url": "https://p3.music.126.net/JqjK7Ms-otoz1xJwY6sjig==/109951174448491611.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415272713"
+    },
     {
       "id": 411580357,
       "name": "静かな部屋で楽しむ呼吸瞑想ピアノ",
@@ -229,12 +257,35 @@
       "publish_date": "2026-12-14",
       "size": 2,
       "company": "华纳音乐",
-      "pic_url": "https://p4.music.126.net/wnq2weGxcey_2FumovUAXQ==/109951174441641747.jpg",
+      "pic_url": "https://p3.music.126.net/wnq2weGxcey_2FumovUAXQ==/109951174441641747.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415086309"
+    },
+    {
+      "id": 413473156,
+      "name": "肉麻说明书",
+      "artists": [
+        {
+          "id": 4592,
+          "name": "马頔"
+        }
+      ],
+      "artist_names": [
+        "马頔"
+      ],
+      "publish_time": 1797177600000,
+      "publish_date": "2026-12-14",
+      "size": 1,
+      "company": "Beijing Modern Sky Culture Development Co.,Ltd.",
+      "pic_url": "https://p4.music.126.net/mR5tT75s0e1oBfDoRWThMQ==/109951174459709069.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=413473156"
     },
     {
       "id": 411577629,
@@ -275,7 +326,7 @@
       "publish_date": "2026-12-14",
       "size": 2,
       "company": "阿家依文化",
-      "pic_url": "https://p3.music.126.net/qLnjlX2AMwyUegOIQyqBIw==/109951174435254196.jpg",
+      "pic_url": "https://p4.music.126.net/qLnjlX2AMwyUegOIQyqBIw==/109951174435254196.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -375,6 +426,29 @@
       "url": "https://music.163.com/#/album?id=407965588"
     },
     {
+      "id": 415445010,
+      "name": "月明处",
+      "artists": [
+        {
+          "id": "131922927",
+          "name": "耶克"
+        }
+      ],
+      "artist_names": [
+        "耶克"
+      ],
+      "publish_time": 1797177600000,
+      "publish_date": "2026-12-14",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/yimW_UPRFf177GJm42QsTg==/109951174459505888.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415445010"
+    },
+    {
       "id": 414231309,
       "name": "春が灯り - When Spring Glows",
       "artists": [
@@ -390,7 +464,7 @@
       "publish_date": "2026-12-14",
       "size": 1,
       "company": "索尼音乐",
-      "pic_url": "https://p4.music.126.net/QwCLwobGq3GtQ63G0pDzQQ==/109951174418599132.jpg",
+      "pic_url": "https://p3.music.126.net/QwCLwobGq3GtQ63G0pDzQQ==/109951174418599132.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -556,7 +630,7 @@
       "publish_date": "2026-12-14",
       "size": 2,
       "company": "云听音乐",
-      "pic_url": "https://p3.music.126.net/YbWgAj5D2XMTvOUI7xGevA==/109951174392172284.jpg",
+      "pic_url": "https://p4.music.126.net/YbWgAj5D2XMTvOUI7xGevA==/109951174392172284.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -579,7 +653,7 @@
       "publish_date": "2026-12-14",
       "size": 1,
       "company": "张彬彬工作室",
-      "pic_url": "https://p3.music.126.net/ZbvisceHXVBXDrXjCCW5ew==/109951174424658336.jpg",
+      "pic_url": "https://p4.music.126.net/ZbvisceHXVBXDrXjCCW5ew==/109951174424658336.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1185,6 +1259,29 @@
       "url": "https://music.163.com/#/album?id=413315222"
     },
     {
+      "id": 414286646,
+      "name": "SOLIDARIDUBS IV",
+      "artists": [
+        {
+          "id": "49260160",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797177600000,
+      "publish_date": "2026-12-14",
+      "size": 18,
+      "company": "Dub Hustle Records",
+      "pic_url": "https://p4.music.126.net/TLxTHx1xfbDD14CeBqzAIQ==/109951174419856765.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414286646"
+    },
+    {
       "id": 415078110,
       "name": "SOAR",
       "artists": [
@@ -1292,7 +1389,7 @@
       "publish_date": "2026-12-14",
       "size": 1,
       "company": "",
-      "pic_url": "https://p4.music.126.net/uDcNsj3UeckPfu7aYpMoAQ==/109951174441501461.jpg",
+      "pic_url": "https://p3.music.126.net/uDcNsj3UeckPfu7aYpMoAQ==/109951174441501461.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -1320,7 +1417,7 @@
       "publish_date": "2026-12-14",
       "size": 1,
       "company": "RCA Records China",
-      "pic_url": "https://p3.music.126.net/G4IJDlEZrzCVuYxht5rT5g==/109951174424908049.jpg",
+      "pic_url": "https://p4.music.126.net/G4IJDlEZrzCVuYxht5rT5g==/109951174424908049.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1458,7 +1555,7 @@
       "publish_date": "2026-12-14",
       "size": 1,
       "company": "daru",
-      "pic_url": "https://p3.music.126.net/m606Mm43hGBwytanfPWKpA==/109951174448957685.jpg",
+      "pic_url": "https://p4.music.126.net/m606Mm43hGBwytanfPWKpA==/109951174448957685.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1740,29 +1837,6 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=415054358"
-    },
-    {
-      "id": 412686971,
-      "name": "Best Of The Best 2027",
-      "artists": [
-        {
-          "id": "49260160",
-          "name": "Various Artists"
-        }
-      ],
-      "artist_names": [
-        "Various Artists"
-      ],
-      "publish_time": 1797177600000,
-      "publish_date": "2026-12-14",
-      "size": 12,
-      "company": "Soundfield",
-      "pic_url": "https://p4.music.126.net/4CXU2Dv_GqK6wnqS-p3M7A==/109951174369463555.jpg",
-      "sub_type": "录音室版",
-      "type": "精选集",
-      "status": null,
-      "description": "",
-      "url": "https://music.163.com/#/album?id=412686971"
     },
     {
       "id": 412192379,
