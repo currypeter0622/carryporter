@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T16:54:33.077555+08:00",
-  "count": 95,
+  "generated_at": "2026-12-15T21:04:39.995080+08:00",
+  "count": 107,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -13,7 +13,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 33,
+        "target_count": 43,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -27,7 +27,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 7,
+        "target_count": 10,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -55,7 +55,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 3,
+        "target_count": 9,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -99,7 +99,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 6,
+        "target_count": 7,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -127,7 +127,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 3,
+        "target_count": 8,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -154,44 +154,88 @@
         "V.A.",
         "华语群星"
       ],
-      "queries_ok": 8,
-      "search_candidates": 640,
+      "queries_ok": 9,
+      "search_candidates": 740,
       "verified_target_count": 7,
-      "errors": [
-        "华语群星: /search 请求失败：/search GET/POST 405"
-      ]
+      "errors": []
     },
     "reference_candidate_pool": {
-      "artists": 2279,
+      "artists": 2280,
       "artist_meta": {
         "method": "GET",
         "limit": 500,
-        "count": 2279,
-        "server_count": 2279,
+        "count": 2280,
+        "server_count": 2280,
         "end_reason": "server_count_reached",
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1797322971.7806206,
+        "saved_at": 1797337306.8827674,
         "source": "live"
       },
-      "relations": 88246,
-      "new_album_candidates": 70,
-      "unique_albums": 40345,
-      "detail_success": 40344,
+      "relations": 88281,
+      "new_album_candidates": 72,
+      "unique_albums": 40342,
+      "detail_success": 40341,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1275,
-      "verify_artists": 666,
+      "date_hit_albums": 1279,
+      "verify_artists": 667,
       "owned_failures": 0,
       "external_hits": 463,
-      "new_release_hits": 127,
+      "new_release_hits": 130,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 95
+    "unique_album_count": 107
   },
   "albums": [
+    {
+      "id": 415804821,
+      "name": "等到大雪落满山（沧桑版）",
+      "artists": [
+        {
+          "id": 121656061,
+          "name": "Han Dawen"
+        }
+      ],
+      "artist_names": [
+        "Han Dawen"
+      ],
+      "publish_time": 1797334200000,
+      "publish_date": "2026-12-15",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/E_GG7gQDv0ToUVAdMl-cjg==/109951174467091411.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415804821"
+    },
+    {
+      "id": 415793617,
+      "name": "深海留白",
+      "artists": [
+        {
+          "id": 124820940,
+          "name": "Hotcell"
+        }
+      ],
+      "artist_names": [
+        "Hotcell"
+      ],
+      "publish_time": 1797329398000,
+      "publish_date": "2026-12-15",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p4.music.126.net/E0o_F2R3VL8SP-IvJHVGqA==/109951174466858404.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415793617"
+    },
     {
       "id": 415723958,
       "name": "우리들의 발라드 2 BEST 1 : 1970 - 1990",
@@ -216,6 +260,52 @@
       "url": "https://music.163.com/#/album?id=415723958"
     },
     {
+      "id": 415043667,
+      "name": "아이야",
+      "artists": [
+        {
+          "id": 1079155,
+          "name": "率智"
+        }
+      ],
+      "artist_names": [
+        "率智"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 2,
+      "company": "M.O.M Entertainment",
+      "pic_url": "https://p3.music.126.net/W7pMOri5TEzomUZTzna_6Q==/109951174440620558.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415043667"
+    },
+    {
+      "id": 413472204,
+      "name": "아름다운 이별",
+      "artists": [
+        {
+          "id": 100482519,
+          "name": "slowly(슬로울리)"
+        }
+      ],
+      "artist_names": [
+        "slowly(슬로울리)"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 2,
+      "company": "Kakao Entertainment Corp.",
+      "pic_url": "https://p3.music.126.net/Bwqv-ZjZQjsnXmAYQkG2wA==/109951174391204068.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=413472204"
+    },
+    {
       "id": 415246800,
       "name": "두번째 시그널 OST Part.3",
       "artists": [
@@ -231,12 +321,58 @@
       "publish_date": "2026-12-15",
       "size": 2,
       "company": "华纳音乐",
-      "pic_url": "https://p4.music.126.net/6QmHkCM6K_MjEgWvQaB82g==/109951174447191443.jpg",
+      "pic_url": "https://p3.music.126.net/6QmHkCM6K_MjEgWvQaB82g==/109951174447191443.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415246800"
+    },
+    {
+      "id": 414664222,
+      "name": "눈사람",
+      "artists": [
+        {
+          "id": 34177375,
+          "name": "郑东元"
+        }
+      ],
+      "artist_names": [
+        "郑东元"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 2,
+      "company": "Kakao Entertainment Corp.",
+      "pic_url": "https://p4.music.126.net/NCGjquGqZT0bhn91Yfqfhg==/109951174429845813.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414664222"
+    },
+    {
+      "id": 414903681,
+      "name": "내가 죽으려고 생각한 것은",
+      "artists": [
+        {
+          "id": 1161041,
+          "name": "李昌燮"
+        }
+      ],
+      "artist_names": [
+        "李昌燮"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 2,
+      "company": "Kakao Entertainment Corp.",
+      "pic_url": "https://p4.music.126.net/JKVqrGHSnGEVl66mQOkwrw==/109951174435723420.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414903681"
     },
     {
       "id": 415523322,
@@ -254,7 +390,7 @@
       "publish_date": "2026-12-15",
       "size": 1,
       "company": "Genie Music Corporation",
-      "pic_url": "https://p3.music.126.net/7om4tmf-k9ZvUt5OGVrQVQ==/109951174459931313.jpg",
+      "pic_url": "https://p4.music.126.net/7om4tmf-k9ZvUt5OGVrQVQ==/109951174459931313.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -525,6 +661,29 @@
       "url": "https://music.163.com/#/album?id=415260907"
     },
     {
+      "id": 415762314,
+      "name": "洛天依ACE翻唱",
+      "artists": [
+        {
+          "id": "98996697",
+          "name": "T.Hao"
+        }
+      ],
+      "artist_names": [
+        "T.Hao"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p4.music.126.net/19ottpSeDw8n9jzmAq6hvw==/109951174466473181.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415762314"
+    },
+    {
       "id": 413947709,
       "name": "気怠い日々 (feat. 初音ミク)",
       "artists": [
@@ -660,7 +819,7 @@
       "publish_date": "2026-12-15",
       "size": 8,
       "company": "KC DIGITAL LIMITED",
-      "pic_url": "https://p3.music.126.net/Ba4TE9NJfT15ez7ZqpTjSA==/109951174440698680.jpg",
+      "pic_url": "https://p4.music.126.net/Ba4TE9NJfT15ez7ZqpTjSA==/109951174440698680.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": 1,
@@ -1174,6 +1333,29 @@
       "url": "https://music.163.com/#/album?id=413948132"
     },
     {
+      "id": 414689781,
+      "name": "不配",
+      "artists": [
+        {
+          "id": 48082785,
+          "name": "罗森涛"
+        }
+      ],
+      "artist_names": [
+        "罗森涛"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 1,
+      "company": "Mofei Music",
+      "pic_url": "https://p4.music.126.net/nfIUagVP1JdnKBkSebC6vw==/109951174430334180.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414689781"
+    },
+    {
       "id": 413946824,
       "name": "ラブジャッジメント (feat. 初音ミク)",
       "artists": [
@@ -1422,6 +1604,29 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=407950675"
+    },
+    {
+      "id": 415796657,
+      "name": "Хит-парад радио шансон",
+      "artists": [
+        {
+          "id": "49260160",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 34,
+      "company": "United Music Group",
+      "pic_url": "https://p3.music.126.net/t8xPUKiClhwJ9j8SKaAQ9g==/109951174466898808.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415796657"
     },
     {
       "id": 415693461,
@@ -1807,12 +2012,35 @@
       "publish_date": "2026-12-15",
       "size": 1,
       "company": "Universal Music Taiwan",
-      "pic_url": "https://p3.music.126.net/VlGaZyvZEEaRQ6Y7IbB-cg==/109951174462634081.jpg",
+      "pic_url": "https://p4.music.126.net/VlGaZyvZEEaRQ6Y7IbB-cg==/109951174462634081.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415624608"
+    },
+    {
+      "id": 415085047,
+      "name": "TAYLOR SWYFT",
+      "artists": [
+        {
+          "id": 35296864,
+          "name": "YLN Foreign"
+        }
+      ],
+      "artist_names": [
+        "YLN Foreign"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 1,
+      "company": "Kakao Entertainment Corp.",
+      "pic_url": "https://p4.music.126.net/U8YP3NE9vGFilIp8JWOLsA==/109951174441692169.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415085047"
     },
     {
       "id": 414651697,
@@ -1981,6 +2209,29 @@
       "url": "https://music.163.com/#/album?id=412836056"
     },
     {
+      "id": 415704090,
+      "name": "Miracles",
+      "artists": [
+        {
+          "id": "32833499",
+          "name": "Travel5"
+        }
+      ],
+      "artist_names": [
+        "Travel5"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p4.music.126.net/cIYBM24aRThUTXJK51HmWA==/109951174466277490.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415704090"
+    },
+    {
       "id": 413176910,
       "name": "Mainstage Ultimate EDM Anthems (Bonus Edition)",
       "artists": [
@@ -2099,6 +2350,29 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=413886688"
+    },
+    {
+      "id": 415289973,
+      "name": "JLR",
+      "artists": [
+        {
+          "id": 33857606,
+          "name": "JAYLERR"
+        }
+      ],
+      "artist_names": [
+        "JAYLERR"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 6,
+      "company": "华纳音乐",
+      "pic_url": "https://p4.music.126.net/d2FqN5yVWEjp9p8_eLHyng==/109951174449349848.jpg",
+      "sub_type": "录音室版",
+      "type": "EP",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415289973"
     },
     {
       "id": 414927755,
@@ -2239,6 +2513,29 @@
       "url": "https://music.163.com/#/album?id=412836014"
     },
     {
+      "id": 415037438,
+      "name": "Doctor",
+      "artists": [
+        {
+          "id": 1046469,
+          "name": "郑镒勋"
+        }
+      ],
+      "artist_names": [
+        "郑镒勋"
+      ],
+      "publish_time": 1797264000000,
+      "publish_date": "2026-12-15",
+      "size": 2,
+      "company": "Universal Music Ltd. Distributed Labels",
+      "pic_url": "https://p4.music.126.net/YVB91MXLHzdAXfGgtgt2bA==/109951174440425814.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415037438"
+    },
+    {
       "id": 415515241,
       "name": "BOOM BOOM BAK",
       "artists": [
@@ -2254,7 +2551,7 @@
       "publish_date": "2026-12-15",
       "size": 2,
       "company": "EEG Music",
-      "pic_url": "https://p4.music.126.net/ZYy4DwCU2JBSz9AWIDajMQ==/109951174459737997.jpg",
+      "pic_url": "https://p3.music.126.net/ZYy4DwCU2JBSz9AWIDajMQ==/109951174459737997.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -2283,29 +2580,6 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=415706727"
-    },
-    {
-      "id": 410313373,
-      "name": "Amber Archive",
-      "artists": [
-        {
-          "id": "49260160",
-          "name": "Various Artists"
-        }
-      ],
-      "artist_names": [
-        "Various Artists"
-      ],
-      "publish_time": 1797264000000,
-      "publish_date": "2026-12-15",
-      "size": 24,
-      "company": "Zoo Series Recordings",
-      "pic_url": "https://p3.music.126.net/qUM2tzAlEl8Od_crFvmz5A==/109951174298613224.jpg",
-      "sub_type": "录音室版",
-      "type": "专辑",
-      "status": null,
-      "description": "",
-      "url": "https://music.163.com/#/album?id=410313373"
     },
     {
       "id": 405731296,
@@ -2392,7 +2666,7 @@
       "publish_date": "2026-12-15",
       "size": 12,
       "company": "StreetVoice/表情銀行MimikBanka",
-      "pic_url": "https://p3.music.126.net/JTGG8hrNmOqzEvl5SEK1jw==/109951174429870511.jpg",
+      "pic_url": "https://p4.music.126.net/JTGG8hrNmOqzEvl5SEK1jw==/109951174429870511.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
