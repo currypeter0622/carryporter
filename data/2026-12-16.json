@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T16:19:15.927059+08:00",
-  "count": 110,
+  "generated_at": "2026-12-16T17:47:28.499896+08:00",
+  "count": 116,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -13,7 +13,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 47,
+        "target_count": 53,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -55,7 +55,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 5,
+        "target_count": 11,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -127,7 +127,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 6,
+        "target_count": 11,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -154,32 +154,34 @@
         "V.A.",
         "华语群星"
       ],
-      "queries_ok": 9,
-      "search_candidates": 735,
+      "queries_ok": 7,
+      "search_candidates": 535,
       "verified_target_count": 10,
-      "errors": []
+      "errors": [
+        "华语群星: /search 请求失败：/search GET/POST 405"
+      ]
     },
     "reference_candidate_pool": {
-      "artists": 2280,
+      "artists": 2281,
       "artist_meta": {
         "method": "GET",
         "limit": 500,
-        "count": 2280,
-        "server_count": 2280,
+        "count": 2281,
+        "server_count": 2281,
         "end_reason": "server_count_reached",
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1797406602.3719623,
+        "saved_at": 1797412265.460804,
         "source": "live"
       },
-      "relations": 88284,
+      "relations": 88328,
       "new_album_candidates": 75,
-      "unique_albums": 40363,
-      "detail_success": 40362,
+      "unique_albums": 40393,
+      "detail_success": 40392,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1288,
+      "date_hit_albums": 1296,
       "verify_artists": 667,
       "owned_failures": 0,
       "external_hits": 473,
@@ -187,9 +189,32 @@
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 110
+    "unique_album_count": 116
   },
   "albums": [
+    {
+      "id": 413738813,
+      "name": "稼轩长短句",
+      "artists": [
+        {
+          "id": 1199126,
+          "name": "上海彩虹室内合唱团"
+        }
+      ],
+      "artist_names": [
+        "上海彩虹室内合唱团"
+      ],
+      "publish_time": 1797393600000,
+      "publish_date": "2026-12-16",
+      "size": 4,
+      "company": "西瓜山",
+      "pic_url": "https://p3.music.126.net/4xKCEnhYiltBQq85QunG4A==/109951174399206796.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=413738813"
+    },
     {
       "id": 415722648,
       "name": "观我生赋",
@@ -219,6 +244,52 @@
       "url": "https://music.163.com/#/album?id=415722648"
     },
     {
+      "id": 415746786,
+      "name": "조금만 더",
+      "artists": [
+        {
+          "id": 51021448,
+          "name": "李秉灿"
+        }
+      ],
+      "artist_names": [
+        "李秉灿"
+      ],
+      "publish_time": 1797350400000,
+      "publish_date": "2026-12-16",
+      "size": 2,
+      "company": "NHN BUGS",
+      "pic_url": "https://p3.music.126.net/h7S4r3CZ12U_NjopJkVEXA==/109951174465998783.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415746786"
+    },
+    {
+      "id": 415555023,
+      "name": "잘자",
+      "artists": [
+        {
+          "id": 33923567,
+          "name": "BE'O"
+        }
+      ],
+      "artist_names": [
+        "BE'O"
+      ],
+      "publish_time": 1797350400000,
+      "publish_date": "2026-12-16",
+      "size": 1,
+      "company": "Kakao Entertainment Corp.",
+      "pic_url": "https://p3.music.126.net/756QUM57aDuFvynBm1liTw==/109951174460781689.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415555023"
+    },
+    {
       "id": 413252685,
       "name": "안개 낀 여수항",
       "artists": [
@@ -234,7 +305,7 @@
       "publish_date": "2026-12-16",
       "size": 2,
       "company": "Kakao Entertainment Corp.",
-      "pic_url": "https://p3.music.126.net/aUvaCdylCmzj0z4XQa240g==/109951174385883851.jpg",
+      "pic_url": "https://p4.music.126.net/aUvaCdylCmzj0z4XQa240g==/109951174385883851.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -267,11 +338,11 @@
       "publish_date": "2026-12-16",
       "size": 3,
       "company": "Universal Music Ltd. Distributed Labels",
-      "pic_url": "http://p4.music.126.net/fOfAzF-GZMvGjSHk_5YcvA==/109951174469617667.jpg",
+      "pic_url": "https://p4.music.126.net/fOfAzF-GZMvGjSHk_5YcvA==/109951174469617667.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
-      "description": "메리 트로트마스 크래딧\n\n메리 트로트마스 (Merry Trotmas)\n\n대한민국 트로트를 대표하는 세 가수, 주현미·박구윤·김수찬이 특별한 크리스마스를 위해 한자리에 모였다!\n\n세대를 아우르는 깊은 감성과 독보적인 음악적 색깔을 지닌 가요계의 전설 주현미, 친근하고 흥겨운 매력으로 대중의 사랑을 받고있는 싱어송라이터 박구윤, 그리고 유쾌한 에너지와 개성 넘치는 매력의 소유자 끼쟁이 김수찬까지. 각기 다른 매력을 가진 세 사람이 만나 트로트만의 특별한 즐거움과 크리스마스의 따뜻한 설렘을 전한다.\n\n“여러분! 메리 트로트마스!”\n\n주현미의 반갑고 사랑스러운 목소리로 시작되는 이번 곡은 첫 소절부터 크리스마스 분위기를 물씬 풍기며 듣는 이들의 마음을 설레게 한다.\n\n신나는 캉캉 디스코(Can-Can Disco) 리듬을 기반으로 트로트 특유의 흥겨운 멜로디와 크리스마스의 화려한 축제 분위기가 어우러져, 듣는 순간 누구나 어깨를 들썩이고 몸을 움직이게 만드는 유쾌한 크리스마스 시즌송으로 탄생했다.\n\n오랜 시간 우리 곁에서 희로애락을 함께해 온 트로트. 작곡가 권순혁의 감각적인 음악적 색채를 더해, 익숙하고 정겨운 트로트의 매력에 크리스마스의 낭만과 경쾌한 디스코 사운드를 접목했다. 남녀노소 누구나 함께 즐길 수 있는 신선하고 특별한 크리스마스 음악으로 완성했다.\n\n세 사람의 개성 넘치는 목소리가 어우러지는 순간, 음악은 더욱 풍성해지고 흥겨움은 배가 된다. 사랑하는 가족, 친구, 연인과 함께하는 자리에서 흥얼거리며 즐기고, 잠시 잊고 있던 웃음과 행복을 다시 꺼내 볼 수 있는 선물 같은 앨범이다.\n\n크리스마스에는 캐럴만 들어야 한다는 고정관념은 잠시 내려놓자!\n\n트로트의 신명 나는 흥과 캉캉 디스코의 폭발적인 에너지가 만나 올겨울을 더욱 뜨겁고 특별하게 만들어 줄 세 사람의 유쾌한 음악적 만남!\n\n매년 크리스마스가 찾아올 때마다 다시 듣고 싶어지는 새로운 크리스마스 시즌송이 될거라 확신한다.\n\n주현미, 박구윤, 김수찬이 함께 전하는 아주 특별한 크리스마스 선물.\n\n올겨울 가장 신나고 흥겨운 크리스마스 인사,\n〈메리 트로트마스(Merry Trotmas)〉!\n\n메리 크리스마스! 메리 트로트마스!\n\n[Credit]\n\nPresented by BAEKGOO ENTERTAINMENT\n\nExecutive Producer 박구윤\nCo Producer 권순혁\nOnline Promotion 장성혁\nDesign Director 정지현\n\nComposed by 박구윤, 김수찬, 권순혁\nLyrics by 박구윤, 김수찬, 권순혁\nArranged by 박구윤, 김수찬, 권순혁\nChorus By 김현아, 박구윤\nPiano By 권순혁\nGuitar By 권순혁\nBass By 권순혁\nDrum By 권순혁\nMixed & Mastered By 권순혁\nRecorded By 김태현 @STUDIO M-LAB",
+      "description": "",
       "url": "https://music.163.com/#/album?id=415875089"
     },
     {
@@ -296,6 +367,29 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=415591855"
+    },
+    {
+      "id": 413729998,
+      "name": "눈꽃",
+      "artists": [
+        {
+          "id": 62287434,
+          "name": "최충현 (화곡동 청개구리)"
+        }
+      ],
+      "artist_names": [
+        "최충현 (화곡동 청개구리)"
+      ],
+      "publish_time": 1797350400000,
+      "publish_date": "2026-12-16",
+      "size": 2,
+      "company": "Kakao Entertainment Corp.",
+      "pic_url": "https://p3.music.126.net/j11zlVkOnY8LooG7_J6Uiw==/109951174399052883.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=413729998"
     },
     {
       "id": 415552352,
@@ -461,7 +555,7 @@
       "publish_date": "2026-12-16",
       "size": 5,
       "company": "索尼音乐",
-      "pic_url": "https://p4.music.126.net/-c5Ry_Ufppq6NTDfWc-3vw==/109951174375366248.jpg",
+      "pic_url": "https://p3.music.126.net/-c5Ry_Ufppq6NTDfWc-3vw==/109951174375366248.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -484,7 +578,7 @@
       "publish_date": "2026-12-16",
       "size": 2,
       "company": "独立发行",
-      "pic_url": "https://p4.music.126.net/c3-mbSCpks8pKEHd3JIitg==/109951174465547813.jpg",
+      "pic_url": "https://p3.music.126.net/c3-mbSCpks8pKEHd3JIitg==/109951174465547813.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -507,7 +601,7 @@
       "publish_date": "2026-12-16",
       "size": 1,
       "company": "indecompany",
-      "pic_url": "https://p4.music.126.net/aV6W1YAnIFmH0ueFTkVGIg==/109951174465547788.jpg",
+      "pic_url": "https://p3.music.126.net/aV6W1YAnIFmH0ueFTkVGIg==/109951174465547788.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -553,7 +647,7 @@
       "publish_date": "2026-12-16",
       "size": 2,
       "company": "百纳娱乐",
-      "pic_url": "https://p4.music.126.net/eFL_MqnyQfIfn8M8U1iJWQ==/109951174465433004.jpg",
+      "pic_url": "https://p3.music.126.net/eFL_MqnyQfIfn8M8U1iJWQ==/109951174465433004.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -622,7 +716,7 @@
       "publish_date": "2026-12-16",
       "size": 2,
       "company": "轨迹唱片",
-      "pic_url": "https://p3.music.126.net/R-I-ynwjbzNe15DxUTmewQ==/109951174460729017.jpg",
+      "pic_url": "https://p4.music.126.net/R-I-ynwjbzNe15DxUTmewQ==/109951174460729017.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -645,7 +739,7 @@
       "publish_date": "2026-12-16",
       "size": 2,
       "company": "(P)2026 AVEX MUSIC CREATIVE INC.",
-      "pic_url": "https://p4.music.126.net/SzRvmx_jAVCk1h8jDIPetg==/109951174429369270.jpg",
+      "pic_url": "https://p3.music.126.net/SzRvmx_jAVCk1h8jDIPetg==/109951174429369270.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -668,7 +762,7 @@
       "publish_date": "2026-12-16",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/Cp6dq9UJeiokgWIdeCRFMQ==/109951174435007614.jpg",
+      "pic_url": "https://p4.music.126.net/Cp6dq9UJeiokgWIdeCRFMQ==/109951174435007614.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": 1,
@@ -765,7 +859,7 @@
       "publish_date": "2026-12-16",
       "size": 1,
       "company": "潮音悦动",
-      "pic_url": "https://p4.music.126.net/WFT9cLodRNgLYV58DEl51g==/109951174447922303.jpg",
+      "pic_url": "https://p3.music.126.net/WFT9cLodRNgLYV58DEl51g==/109951174447922303.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -890,7 +984,7 @@
       "publish_date": "2026-12-16",
       "size": 2,
       "company": "黄色石头",
-      "pic_url": "https://p3.music.126.net/0eCQHd0fq-FgCmbdx0fn-Q==/109951174461021012.jpg",
+      "pic_url": "https://p4.music.126.net/0eCQHd0fq-FgCmbdx0fn-Q==/109951174461021012.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -982,7 +1076,7 @@
       "publish_date": "2026-12-16",
       "size": 12,
       "company": "StreetVoice",
-      "pic_url": "https://p3.music.126.net/rUyl5-C1a836i3uSaRDxjQ==/109951174300297067.jpg",
+      "pic_url": "https://p4.music.126.net/rUyl5-C1a836i3uSaRDxjQ==/109951174300297067.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -1005,7 +1099,7 @@
       "publish_date": "2026-12-16",
       "size": 4,
       "company": "NiohyakuWIND",
-      "pic_url": "https://p3.music.126.net/t5OR73uar6U3STivqYAnfQ==/109951174459730254.jpg",
+      "pic_url": "https://p4.music.126.net/t5OR73uar6U3STivqYAnfQ==/109951174459730254.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": 1,
@@ -1084,7 +1178,7 @@
       "publish_date": "2026-12-16",
       "size": 2,
       "company": "KARENT",
-      "pic_url": "https://p4.music.126.net/SvGtEi72LghzUk9BCNxO-A==/109951174380022791.jpg",
+      "pic_url": "https://p3.music.126.net/SvGtEi72LghzUk9BCNxO-A==/109951174380022791.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1107,7 +1201,7 @@
       "publish_date": "2026-12-16",
       "size": 18,
       "company": "Nippon Columbia Co., Ltd./NIPPONOPHONE",
-      "pic_url": "https://p3.music.126.net/KsnSrlRFuuAE55lK-sChNg==/109951174397806801.jpg",
+      "pic_url": "https://p4.music.126.net/KsnSrlRFuuAE55lK-sChNg==/109951174397806801.jpg",
       "sub_type": "Remix",
       "type": "专辑",
       "status": 1,
@@ -1153,7 +1247,7 @@
       "publish_date": "2026-12-16",
       "size": 1,
       "company": "华纳音乐",
-      "pic_url": "https://p4.music.126.net/776pujk4UQCgtwxx_dHSVw==/109951174454706572.jpg",
+      "pic_url": "https://p3.music.126.net/776pujk4UQCgtwxx_dHSVw==/109951174454706572.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1274,6 +1368,34 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=412388974"
+    },
+    {
+      "id": 413550347,
+      "name": "christmas song (with chan)",
+      "artists": [
+        {
+          "id": 12009165,
+          "name": "George"
+        },
+        {
+          "id": 28387497,
+          "name": "Chan (찬)"
+        }
+      ],
+      "artist_names": [
+        "George",
+        "Chan (찬)"
+      ],
+      "publish_time": 1797350400000,
+      "publish_date": "2026-12-16",
+      "size": 1,
+      "company": "EMA Recordings",
+      "pic_url": "https://p4.music.126.net/WEwO_Y1mwnkW1Wi9dadF7Q==/109951174441114670.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=413550347"
     },
     {
       "id": 392277606,
@@ -1641,7 +1763,7 @@
       "publish_date": "2026-12-16",
       "size": 9,
       "company": "IRORI Records",
-      "pic_url": "https://p3.music.126.net/KcT0ic0m4rMOAuZPeoMD5w==/109951174397747782.jpg",
+      "pic_url": "https://p4.music.126.net/KcT0ic0m4rMOAuZPeoMD5w==/109951174397747782.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -1907,6 +2029,29 @@
       "url": "https://music.163.com/#/album?id=413068345"
     },
     {
+      "id": 415420663,
+      "name": "OUR SEASON",
+      "artists": [
+        {
+          "id": 59241480,
+          "name": "ONE PACT"
+        }
+      ],
+      "artist_names": [
+        "ONE PACT"
+      ],
+      "publish_time": 1797350400000,
+      "publish_date": "2026-12-16",
+      "size": 2,
+      "company": "华纳音乐",
+      "pic_url": "https://p3.music.126.net/3uKh8GONykBwoLxkX_9gyg==/109951174455721460.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415420663"
+    },
+    {
       "id": 414676704,
       "name": "Nightday",
       "artists": [
@@ -2129,7 +2274,7 @@
       "publish_date": "2026-12-16",
       "size": 1,
       "company": "터보제이케이컴퍼니",
-      "pic_url": "https://p4.music.126.net/we-u_zV7P8nsr0oUzHqS6g==/109951174424092622.jpg",
+      "pic_url": "https://p3.music.126.net/we-u_zV7P8nsr0oUzHqS6g==/109951174424092622.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -2300,7 +2445,7 @@
       "publish_date": "2026-12-16",
       "size": 1,
       "company": "Rise Records",
-      "pic_url": "https://p4.music.126.net/SHKXajX04gD5hdmdhDnarA==/109951174468419112.jpg",
+      "pic_url": "https://p3.music.126.net/SHKXajX04gD5hdmdhDnarA==/109951174468419112.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -2448,7 +2593,7 @@
       "publish_date": "2026-12-16",
       "size": 1,
       "company": "索尼音乐",
-      "pic_url": "https://p3.music.126.net/BVfDweF3-d9B-Xym-73png==/109951174393307492.jpg",
+      "pic_url": "https://p4.music.126.net/BVfDweF3-d9B-Xym-73png==/109951174393307492.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -2476,7 +2621,7 @@
       "publish_date": "2026-12-16",
       "size": 35,
       "company": "Bookstream Hörbücher",
-      "pic_url": "https://p3.music.126.net/UfRe6OU1WGmTky1DMLJqlw==/109951174361056399.jpg",
+      "pic_url": "https://p4.music.126.net/UfRe6OU1WGmTky1DMLJqlw==/109951174361056399.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
