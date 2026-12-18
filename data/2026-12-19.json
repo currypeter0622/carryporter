@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T01:11:57.019923+08:00",
-  "count": 59,
+  "generated_at": "2026-12-19T04:41:23.710061+08:00",
+  "count": 69,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -13,7 +13,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 11,
+        "target_count": 15,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -69,7 +69,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 0,
+        "target_count": 4,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -154,10 +154,12 @@
         "V.A.",
         "华语群星"
       ],
-      "queries_ok": 9,
-      "search_candidates": 733,
+      "queries_ok": 8,
+      "search_candidates": 633,
       "verified_target_count": 8,
-      "errors": []
+      "errors": [
+        "华语群星: /search 请求失败：/search GET/POST 405"
+      ]
     },
     "reference_candidate_pool": {
       "artists": 2282,
@@ -170,24 +172,24 @@
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1797612056.9282186,
+        "saved_at": 1797624951.5308347,
         "source": "live"
       },
-      "relations": 88436,
-      "new_album_candidates": 154,
-      "unique_albums": 40367,
-      "detail_success": 40366,
+      "relations": 88438,
+      "new_album_candidates": 158,
+      "unique_albums": 40372,
+      "detail_success": 40371,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1239,
-      "verify_artists": 691,
+      "date_hit_albums": 1249,
+      "verify_artists": 693,
       "owned_failures": 0,
-      "external_hits": 472,
-      "new_release_hits": 183,
+      "external_hits": 479,
+      "new_release_hits": 193,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 59
+    "unique_album_count": 69
   },
   "albums": [
     {
@@ -206,7 +208,7 @@
       "publish_date": "2026-12-19",
       "size": 2,
       "company": "Universal Music China",
-      "pic_url": "https://p4.music.126.net/XJQ7JebZVeorq1XA2w3gkw==/109951174466005458.jpg",
+      "pic_url": "https://p3.music.126.net/XJQ7JebZVeorq1XA2w3gkw==/109951174466005458.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -229,7 +231,7 @@
       "publish_date": "2026-12-19",
       "size": 1,
       "company": "",
-      "pic_url": "https://p4.music.126.net/Fr-y32XsiKMpjVSXh6B-Yg==/109951174467524350.jpg",
+      "pic_url": "https://p3.music.126.net/Fr-y32XsiKMpjVSXh6B-Yg==/109951174467524350.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -326,7 +328,7 @@
       "publish_date": "2026-12-19",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/2aC3Ge8joSfStQirHYoVQA==/109951174483988669.jpg",
+      "pic_url": "https://p4.music.126.net/2aC3Ge8joSfStQirHYoVQA==/109951174483988669.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -487,12 +489,35 @@
       "publish_date": "2026-12-19",
       "size": 1,
       "company": "网易·云上",
-      "pic_url": "https://p4.music.126.net/PD7p28W5gEO7MbEY3x1sWA==/109951174472940481.jpg",
+      "pic_url": "https://p3.music.126.net/PD7p28W5gEO7MbEY3x1sWA==/109951174472940481.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=416036667"
+    },
+    {
+      "id": 616450086,
+      "name": "同侠",
+      "artists": [
+        {
+          "id": "60890848",
+          "name": "曹稳健"
+        }
+      ],
+      "artist_names": [
+        "曹稳健"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p4.music.126.net/tadAtRxguL2rAr38b0zwig==/109951174486647294.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616450086"
     },
     {
       "id": 411837327,
@@ -539,6 +564,29 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=411594265"
+    },
+    {
+      "id": 408291827,
+      "name": "僕らの年末年始 (feat. KAITO, 鏡音リン & 鏡音レン)",
+      "artists": [
+        {
+          "id": 94538322,
+          "name": "一色ユウキ"
+        }
+      ],
+      "artist_names": [
+        "一色ユウキ"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 1,
+      "company": "Luminous Air Label",
+      "pic_url": "https://p4.music.126.net/hVFgLofn6yMd8vhXo4X1_g==/109951174236869411.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=408291827"
     },
     {
       "id": 414777598,
@@ -592,6 +640,29 @@
       "url": "https://music.163.com/#/album?id=414493117"
     },
     {
+      "id": 415830161,
+      "name": "何にもできない！！！",
+      "artists": [
+        {
+          "id": 56050842,
+          "name": "ぴーなた"
+        }
+      ],
+      "artist_names": [
+        "ぴーなた"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 1,
+      "company": "ぴーなた",
+      "pic_url": "https://p3.music.126.net/fPp2I6EgC90FghiqObd6fg==/109951174467623481.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415830161"
+    },
+    {
       "id": 415724020,
       "name": "仔细",
       "artists": [
@@ -612,12 +683,35 @@
       "publish_date": "2026-12-19",
       "size": 1,
       "company": "INDE COMPANY",
-      "pic_url": "https://p3.music.126.net/WrUTzOb1PoQU7-A68Y_3nQ==/109951174465368159.jpg",
+      "pic_url": "https://p4.music.126.net/WrUTzOb1PoQU7-A68Y_3nQ==/109951174465368159.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415724020"
+    },
+    {
+      "id": 616494280,
+      "name": "乱写",
+      "artists": [
+        {
+          "id": "33380339",
+          "name": "PAQII"
+        }
+      ],
+      "artist_names": [
+        "PAQII"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p4.music.126.net/Bv8r4cCO1mnjKSuuP-QYyg==/109951174487353984.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616494280"
     },
     {
       "id": 416218703,
@@ -658,7 +752,7 @@
       "publish_date": "2026-12-19",
       "size": 1,
       "company": "",
-      "pic_url": "https://p4.music.126.net/lnB9g6hW2ASPPLp92QgdMQ==/109951174465606798.jpg",
+      "pic_url": "https://p3.music.126.net/lnB9g6hW2ASPPLp92QgdMQ==/109951174465606798.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1075,6 +1169,52 @@
       "url": "https://music.163.com/#/album?id=415973245"
     },
     {
+      "id": 616503175,
+      "name": "Padel Padel Padel",
+      "artists": [
+        {
+          "id": "104700",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 42,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p4.music.126.net/PfJLEsUrGF_tOtuh5l-dNQ==/109951174486899882.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616503175"
+    },
+    {
+      "id": 616501692,
+      "name": "Olahraga Pagi",
+      "artists": [
+        {
+          "id": "104700",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 17,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p3.music.126.net/RzS61vf3Iyjo7fZtdzk70w==/109951174486882525.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616501692"
+    },
+    {
       "id": 414058014,
       "name": "New Year Top Dubstep 2027",
       "artists": [
@@ -1113,7 +1253,7 @@
       "publish_date": "2026-12-19",
       "size": 15,
       "company": "AYO!",
-      "pic_url": "https://p3.music.126.net/fAzxtRVbc-tx3oS2czhfzA==/109951174482439813.jpg",
+      "pic_url": "https://p4.music.126.net/fAzxtRVbc-tx3oS2czhfzA==/109951174482439813.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -1190,6 +1330,34 @@
       "url": "https://music.163.com/#/album?id=415182089"
     },
     {
+      "id": 415609828,
+      "name": "KAGE (feat.可不)",
+      "artists": [
+        {
+          "id": 95486260,
+          "name": "HorseSea1"
+        },
+        {
+          "id": 47893107,
+          "name": "可不"
+        }
+      ],
+      "artist_names": [
+        "HorseSea1",
+        "可不"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 1,
+      "company": "HorseSea1",
+      "pic_url": "https://p3.music.126.net/LmwNxti-Jq8O89X518oPzw==/109951174462153314.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415609828"
+    },
+    {
       "id": 414848217,
       "name": "I love you Goodbye (我失去了你世界再无其他)",
       "artists": [
@@ -1210,7 +1378,7 @@
       "publish_date": "2026-12-19",
       "size": 2,
       "company": "乐氧（上海）文化",
-      "pic_url": "https://p3.music.126.net/e7J1q4WWtzM7vWbUXyfQ3A==/109951174434568412.jpg",
+      "pic_url": "https://p4.music.126.net/e7J1q4WWtzM7vWbUXyfQ3A==/109951174434568412.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1504,6 +1672,29 @@
       "url": "https://music.163.com/#/album?id=414797224"
     },
     {
+      "id": 616502490,
+      "name": "Boss Fight Beats",
+      "artists": [
+        {
+          "id": "104700",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 20,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p3.music.126.net/TVHiNhUF52vSV4dnCdDA4w==/109951174486903822.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616502490"
+    },
+    {
       "id": 414057966,
       "name": "Best Christmas Tracks 2027",
       "artists": [
@@ -1525,6 +1716,29 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=414057966"
+    },
+    {
+      "id": 616503372,
+      "name": "Bel Pulang Sekolah",
+      "artists": [
+        {
+          "id": "104700",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 46,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p4.music.126.net/4EmeKY6LRH6bZFXYri3MtQ==/109951174486919156.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616503372"
     },
     {
       "id": 616375330,
@@ -1586,6 +1800,84 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=413092703"
+    },
+    {
+      "id": 616502068,
+      "name": "\"Holiday Music\": A Classical Celebration",
+      "artists": [
+        {
+          "id": "36490",
+          "name": "Johann Sebastian Bach"
+        },
+        {
+          "id": "60942",
+          "name": "Johannes Brahms"
+        },
+        {
+          "id": "129782",
+          "name": "Felix Mendelssohn"
+        },
+        {
+          "id": "31197139",
+          "name": "George frideric Handel"
+        },
+        {
+          "id": "231393",
+          "name": "Pyotr Ilyich Tchaikovsky"
+        },
+        {
+          "id": "33737",
+          "name": "Frédéric François Chopin"
+        },
+        {
+          "id": "28510",
+          "name": "Antonio Vivaldi"
+        },
+        {
+          "id": "29976",
+          "name": "Claude Debussy"
+        },
+        {
+          "id": "123521",
+          "name": "Erik Satie"
+        },
+        {
+          "id": "43613",
+          "name": "Сергей Рахманинов"
+        },
+        {
+          "id": "38731",
+          "name": "Ludwig van Beethoven"
+        },
+        {
+          "id": "804174",
+          "name": "Wolfgang Amadeus Mozart"
+        }
+      ],
+      "artist_names": [
+        "Johann Sebastian Bach",
+        "Johannes Brahms",
+        "Felix Mendelssohn",
+        "George frideric Handel",
+        "Pyotr Ilyich Tchaikovsky",
+        "Frédéric François Chopin",
+        "Antonio Vivaldi",
+        "Claude Debussy",
+        "Erik Satie",
+        "Сергей Рахманинов",
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 71,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p3.music.126.net/aZt8jkvX6ScLlBsK31cfwQ==/109951174486892929.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616502068"
     }
   ]
 }
