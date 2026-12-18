@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T07:57:54.906164+08:00",
-  "count": 196,
+  "generated_at": "2026-12-18T18:53:51.171823+08:00",
+  "count": 238,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -13,7 +13,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 69,
+        "target_count": 100,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -27,7 +27,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 32,
+        "target_count": 47,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -41,7 +41,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 29,
+        "target_count": 34,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -55,7 +55,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 0,
+        "target_count": 11,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -99,7 +99,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 26,
+        "target_count": 41,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -113,7 +113,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 18,
+        "target_count": 23,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -127,7 +127,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 0,
+        "target_count": 9,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -154,9 +154,9 @@
         "V.A.",
         "华语群星"
       ],
-      "queries_ok": 8,
-      "search_candidates": 634,
-      "verified_target_count": 10,
+      "queries_ok": 9,
+      "search_candidates": 736,
+      "verified_target_count": 11,
       "errors": [
         "华语群星: /search 请求失败：/search GET/POST 405"
       ]
@@ -172,26 +172,248 @@
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1797549936.0299606,
+        "saved_at": 1797588984.2455475,
         "source": "live"
       },
-      "relations": 88435,
-      "new_album_candidates": 157,
-      "unique_albums": 40376,
-      "detail_success": 40375,
+      "relations": 88386,
+      "new_album_candidates": 163,
+      "unique_albums": 40366,
+      "detail_success": 40365,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1349,
-      "verify_artists": 733,
+      "date_hit_albums": 1363,
+      "verify_artists": 738,
       "owned_failures": 0,
-      "external_hits": 503,
-      "new_release_hits": 176,
+      "external_hits": 511,
+      "new_release_hits": 192,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 196
+    "unique_album_count": 238
   },
   "albums": [
+    {
+      "id": 414262960,
+      "name": "不要逼",
+      "artists": [
+        {
+          "id": 8687,
+          "name": "林二汶"
+        }
+      ],
+      "artist_names": [
+        "林二汶"
+      ],
+      "publish_time": 1797567480000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "北河三音乐",
+      "pic_url": "https://p3.music.126.net/F14JNhlt4YpYAcGcPW_SGQ==/109951174419360486.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414262960"
+    },
+    {
+      "id": 616367102,
+      "name": "Live Soundtrack in 2025 Shenzhen",
+      "artists": [
+        {
+          "id": 918003,
+          "name": "大波浪"
+        }
+      ],
+      "artist_names": [
+        "大波浪"
+      ],
+      "publish_time": 1797566400000,
+      "publish_date": "2026-12-18",
+      "size": 26,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/56xDr29-abA6fTHQqeghVQ==/109951174477791497.jpg",
+      "sub_type": "现场版",
+      "type": "专辑",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616367102"
+    },
+    {
+      "id": 616361568,
+      "name": "Live Soundtrack in 2025 Beijing",
+      "artists": [
+        {
+          "id": 918003,
+          "name": "大波浪"
+        }
+      ],
+      "artist_names": [
+        "大波浪"
+      ],
+      "publish_time": 1797562800000,
+      "publish_date": "2026-12-18",
+      "size": 26,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/pEAc_JKzf-COrQYUby_Riw==/109951174477801771.jpg",
+      "sub_type": "现场版",
+      "type": "专辑",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616361568"
+    },
+    {
+      "id": 415981439,
+      "name": "한여름에 쌓인 눈처럼 우리 사이도 다 녹았어",
+      "artists": [
+        {
+          "id": 131377200,
+          "name": "BEGRITZ(비그릿츠)"
+        }
+      ],
+      "artist_names": [
+        "BEGRITZ(비그릿츠)"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "Genie Music Corporation",
+      "pic_url": "https://p3.music.126.net/-EMyJPRsZkjZ0nFytOxaMw==/109951174471730456.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415981439"
+    },
+    {
+      "id": 415945994,
+      "name": "이소라 리메이크 앨범 Part 1",
+      "artists": [
+        {
+          "id": 125629,
+          "name": "李素罗"
+        }
+      ],
+      "artist_names": [
+        "李素罗"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 2,
+      "company": "Universal Music Ltd. Distributed Labels",
+      "pic_url": "https://p4.music.126.net/oSLqeVCmvSyY9ruZFloIqw==/109951174470949687.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415945994"
+    },
+    {
+      "id": 415804233,
+      "name": "숨, 을",
+      "artists": [
+        {
+          "id": 48507256,
+          "name": "OSUN"
+        }
+      ],
+      "artist_names": [
+        "OSUN"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 5,
+      "company": "华纳音乐",
+      "pic_url": "https://p4.music.126.net/MmWsXG8MEYOM-rdE-zSweA==/109951174467058515.jpg",
+      "sub_type": "录音室版",
+      "type": "EP",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415804233"
+    },
+    {
+      "id": 415938449,
+      "name": "사랑한다, 사랑하지 않는다",
+      "artists": [
+        {
+          "id": 98746704,
+          "name": "진엘 (브라더스)"
+        }
+      ],
+      "artist_names": [
+        "진엘 (브라더스)"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 2,
+      "company": "Genie Music Corporation",
+      "pic_url": "https://p4.music.126.net/lqP72GQAkKWqLLDL560gLA==/109951174470711530.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415938449"
+    },
+    {
+      "id": 616364141,
+      "name": "미스터트롯4 예선전 베스트 PART1",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 16,
+      "company": "Kakao Entertainment Corp.",
+      "pic_url": "https://p4.music.126.net/I1B0_a9K_4B658w6_1_EwA==/109951174482341211.jpg",
+      "sub_type": "录音室版",
+      "type": "精选集",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616364141"
+    },
+    {
+      "id": 414248032,
+      "name": "귀귀・강강술래",
+      "artists": [
+        {
+          "id": "98540494",
+          "name": "뭐든지모에화"
+        },
+        {
+          "id": "126902417",
+          "name": "Kasane Teto"
+        },
+        {
+          "id": "188274",
+          "name": "GUMI"
+        },
+        {
+          "id": "131733701",
+          "name": "오토마치 우나"
+        }
+      ],
+      "artist_names": [
+        "뭐든지모에화",
+        "Kasane Teto",
+        "GUMI",
+        "오토마치 우나"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 2,
+      "company": "AnythingBecomeMoe",
+      "pic_url": "https://p4.music.126.net/Q5Fsg1GGFV99OSDykvhE5g==/109951174418979333.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414248032"
+    },
     {
       "id": 415562715,
       "name": "黑乌鸦·我推的歌",
@@ -208,7 +430,7 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "讯飞音乐",
-      "pic_url": "https://p3.music.126.net/4acn8KzzYIMM8LRsAlf37Q==/109951174460913086.jpg",
+      "pic_url": "https://p4.music.126.net/4acn8KzzYIMM8LRsAlf37Q==/109951174460913086.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -231,12 +453,35 @@
       "publish_date": "2026-12-18",
       "size": 28,
       "company": "Various Artists",
-      "pic_url": "https://p3.music.126.net/C46XtVuLaum_KV16gbjTAg==/109951174471132092.jpg",
+      "pic_url": "https://p4.music.126.net/C46XtVuLaum_KV16gbjTAg==/109951174471132092.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=415954795"
+    },
+    {
+      "id": 616355461,
+      "name": "雪比情深",
+      "artists": [
+        {
+          "id": "60890848",
+          "name": "曹稳健"
+        }
+      ],
+      "artist_names": [
+        "曹稳健"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/T1HpASXjlLvTVa8xCvjeUg==/109951174482791061.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616355461"
     },
     {
       "id": 415576262,
@@ -254,7 +499,7 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "Columbia Records China×深声不息",
-      "pic_url": "https://p4.music.126.net/2v56P6ZhZMFzFdoKnDcQpw==/109951174461204083.jpg",
+      "pic_url": "https://p3.music.126.net/2v56P6ZhZMFzFdoKnDcQpw==/109951174461204083.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -277,12 +522,35 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "StreetVoice/Commonwealth Music",
-      "pic_url": "https://p3.music.126.net/ke2tLDD1_G0za1s5Z-b0pQ==/109951174471886781.jpg",
+      "pic_url": "https://p4.music.126.net/ke2tLDD1_G0za1s5Z-b0pQ==/109951174471886781.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415991798"
+    },
+    {
+      "id": 416000489,
+      "name": "那年的冬",
+      "artists": [
+        {
+          "id": 30615647,
+          "name": "杨小壮"
+        }
+      ],
+      "artist_names": [
+        "杨小壮"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 2,
+      "company": "成都麦语传音",
+      "pic_url": "https://p3.music.126.net/SgPjfouNxHGGW-RXb_yfjA==/109951174472083033.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=416000489"
     },
     {
       "id": 411593141,
@@ -308,6 +576,90 @@
       "url": "https://music.163.com/#/album?id=411593141"
     },
     {
+      "id": 413534039,
+      "name": "被救赎 SAVED",
+      "artists": [
+        {
+          "id": 29303235,
+          "name": "PSY.P"
+        }
+      ],
+      "artist_names": [
+        "PSY.P"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 11,
+      "company": "StreetVoice/PSYLIFE Vision",
+      "pic_url": "https://p4.music.126.net/iXfukLw6yRWDJGD3T3qDkg==/109951174392498955.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=413534039"
+    },
+    {
+      "id": 616354436,
+      "name": "衔丝之子",
+      "artists": [
+        {
+          "id": "130805356",
+          "name": "音召p"
+        }
+      ],
+      "artist_names": [
+        "音召p"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/dM0vPsxs-0oarnghqG8e7Q==/109951174482709289.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616354436"
+    },
+    {
+      "id": 414847402,
+      "name": "行星计划VOL.6 “追逐 1% 野生”",
+      "artists": [
+        {
+          "id": 0,
+          "name": "MAMAHUHU"
+        },
+        {
+          "id": 0,
+          "name": "Me and My Sandcastle"
+        },
+        {
+          "id": 0,
+          "name": "祝游会"
+        },
+        {
+          "id": 131829333,
+          "name": "Tiny Time 㑀霓时间"
+        }
+      ],
+      "artist_names": [
+        "MAMAHUHU",
+        "Me and My Sandcastle",
+        "祝游会",
+        "Tiny Time 㑀霓时间"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 4,
+      "company": "行星计划",
+      "pic_url": "https://p4.music.126.net/z4UjNJalxW1ywB7kPdbWFQ==/109951174434580357.jpg",
+      "sub_type": "录音室版",
+      "type": "EP",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414847402"
+    },
+    {
       "id": 415264998,
       "name": "融爱",
       "artists": [
@@ -331,6 +683,29 @@
       "url": "https://music.163.com/#/album?id=415264998"
     },
     {
+      "id": 416242504,
+      "name": "药草与祷言",
+      "artists": [
+        {
+          "id": "34744473",
+          "name": "赵大林"
+        }
+      ],
+      "artist_names": [
+        "赵大林"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 2,
+      "company": "",
+      "pic_url": "https://p4.music.126.net/JEu1Unh-eWuy9pgyer8ZOA==/109951174479222387.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=416242504"
+    },
+    {
       "id": 416190436,
       "name": "茉茉pt.2",
       "artists": [
@@ -346,7 +721,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/9eQTo5HpoOfgCForHdxUJg==/109951174477249659.jpg",
+      "pic_url": "https://p4.music.126.net/9eQTo5HpoOfgCForHdxUJg==/109951174477249659.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -377,6 +752,52 @@
       "url": "https://music.163.com/#/album?id=414428417"
     },
     {
+      "id": 616354599,
+      "name": "纽岳市（YYC）",
+      "artists": [
+        {
+          "id": 34443310,
+          "name": "李晨曦Chrisulous"
+        }
+      ],
+      "artist_names": [
+        "李晨曦Chrisulous"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/GFbXcaSJZQegkDvBcNA7NQ==/109951174482883334.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616354599"
+    },
+    {
+      "id": 416242754,
+      "name": "纸人谣",
+      "artists": [
+        {
+          "id": "131379617",
+          "name": "blabby"
+        }
+      ],
+      "artist_names": [
+        "blabby"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/__GCVwY3TKovDWWFu6Gd9A==/109951174481401262.jpg",
+      "sub_type": "DEMO",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=416242754"
+    },
+    {
       "id": 415808229,
       "name": "纯白地狱",
       "artists": [
@@ -403,6 +824,62 @@
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415808229"
+    },
+    {
+      "id": 415655682,
+      "name": "眼眸（Gentle boy）",
+      "artists": [
+        {
+          "id": "53319233",
+          "name": "Shining"
+        },
+        {
+          "id": "159692",
+          "name": "初音ミク"
+        },
+        {
+          "id": "47526751",
+          "name": "祝融"
+        }
+      ],
+      "artist_names": [
+        "Shining",
+        "初音ミク",
+        "祝融"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "秀动发行",
+      "pic_url": "https://p4.music.126.net/tsq5zIWN8t9Q7LQDU1F9fQ==/109951174464176897.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415655682"
+    },
+    {
+      "id": 616354960,
+      "name": "白衣少侠",
+      "artists": [
+        {
+          "id": "60890848",
+          "name": "曹稳健"
+        }
+      ],
+      "artist_names": [
+        "曹稳健"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/Dke0_MmMWqWKKWPB2v6R8w==/109951174483425428.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616354960"
     },
     {
       "id": 415953134,
@@ -451,6 +928,29 @@
       "url": "https://music.163.com/#/album?id=415775655"
     },
     {
+      "id": 414471788,
+      "name": "燕尾蝶",
+      "artists": [
+        {
+          "id": 29032531,
+          "name": "Whydg"
+        }
+      ],
+      "artist_names": [
+        "Whydg"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "第四音乐",
+      "pic_url": "https://p4.music.126.net/wfH8HD3EwI3drv5LQmjG2g==/109951174424726822.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414471788"
+    },
+    {
       "id": 416161279,
       "name": "灰天空",
       "artists": [
@@ -489,12 +989,35 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "滚石唱片",
-      "pic_url": "https://p3.music.126.net/LxEeE04FNgtBb96KmB8D0g==/109951174470909693.jpg",
+      "pic_url": "https://p4.music.126.net/LxEeE04FNgtBb96KmB8D0g==/109951174470909693.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415947927"
+    },
+    {
+      "id": 616355744,
+      "name": "洛天依14周年",
+      "artists": [
+        {
+          "id": "12148158",
+          "name": "达不溜W"
+        }
+      ],
+      "artist_names": [
+        "达不溜W"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "",
+      "pic_url": "https://p3.music.126.net/d9ImSMOgJORuFJ19JbzGAw==/109951174483065907.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616355744"
     },
     {
       "id": 416173157,
@@ -563,7 +1086,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "索尼音乐",
-      "pic_url": "https://p3.music.126.net/WwH17H10on3xFnt_fp5WSA==/109951174460015547.jpg",
+      "pic_url": "https://p4.music.126.net/WwH17H10on3xFnt_fp5WSA==/109951174460015547.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -591,7 +1114,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "KARENT",
-      "pic_url": "https://p4.music.126.net/o3lSb3VJ2k8MPXZE9PAg0Q==/109951174441251686.jpg",
+      "pic_url": "https://p3.music.126.net/o3lSb3VJ2k8MPXZE9PAg0Q==/109951174441251686.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -642,7 +1165,7 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "DeSOUND Recordings",
-      "pic_url": "https://p4.music.126.net/_xajd-EbaLzITUHpCg4UCw==/109951174460639581.jpg",
+      "pic_url": "https://p3.music.126.net/_xajd-EbaLzITUHpCg4UCw==/109951174460639581.jpg",
       "sub_type": "Remix",
       "type": "Single",
       "status": null,
@@ -665,7 +1188,7 @@
       "publish_date": "2026-12-18",
       "size": 30,
       "company": "Various Artists",
-      "pic_url": "https://p4.music.126.net/Ml5RXK9WOQDcjkFARssdcA==/109951174228488954.jpg",
+      "pic_url": "https://p3.music.126.net/Ml5RXK9WOQDcjkFARssdcA==/109951174228488954.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -694,6 +1217,29 @@
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=401361207"
+    },
+    {
+      "id": 416146927,
+      "name": "打折",
+      "artists": [
+        {
+          "id": 12158039,
+          "name": "郭冠廷"
+        }
+      ],
+      "artist_names": [
+        "郭冠廷"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 3,
+      "company": "北京潮石音乐科技有限公司",
+      "pic_url": "https://p4.music.126.net/zmIY8eU9zdKcXd_emVv3BA==/109951174476123490.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=416146927"
     },
     {
       "id": 415974152,
@@ -734,7 +1280,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "",
-      "pic_url": "https://p4.music.126.net/KJd-pzg-uoSdQDRe8KNbog==/109951174460575210.jpg",
+      "pic_url": "https://p3.music.126.net/KJd-pzg-uoSdQDRe8KNbog==/109951174460575210.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -757,7 +1303,7 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "华纳音乐",
-      "pic_url": "https://p4.music.126.net/iDGF6lPUdeJGJJFAxiRMWA==/109951174464196530.jpg",
+      "pic_url": "https://p3.music.126.net/iDGF6lPUdeJGJJFAxiRMWA==/109951174464196530.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -780,7 +1326,7 @@
       "publish_date": "2026-12-18",
       "size": 13,
       "company": "",
-      "pic_url": "https://p3.music.126.net/mhBrJ8iUjPRGOcI1fvWttg==/109951174476749539.jpg",
+      "pic_url": "https://p4.music.126.net/mhBrJ8iUjPRGOcI1fvWttg==/109951174476749539.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": 1,
@@ -803,12 +1349,35 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "偉德娛樂",
-      "pic_url": "https://p3.music.126.net/uwKxStLe4U5CoE-AXXaYLw==/109951174425903808.jpg",
+      "pic_url": "https://p4.music.126.net/uwKxStLe4U5CoE-AXXaYLw==/109951174425903808.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=414518329"
+    },
+    {
+      "id": 415588928,
+      "name": "婷",
+      "artists": [
+        {
+          "id": 1053301,
+          "name": "利川"
+        }
+      ],
+      "artist_names": [
+        "利川"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 2,
+      "company": "乐享音乐",
+      "pic_url": "https://p4.music.126.net/ns1FeXiMg9pAASTPxCtPrQ==/109951174461276935.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415588928"
     },
     {
       "id": 414888204,
@@ -826,7 +1395,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/bwJ9lgXaGZOs_Af29NMvbA==/109951174477483666.jpg",
+      "pic_url": "https://p4.music.126.net/bwJ9lgXaGZOs_Af29NMvbA==/109951174477483666.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -858,7 +1427,7 @@
     },
     {
       "id": 416193908,
-      "name": "夢相逢",
+      "name": "夢相逢Meet Me in the Dream",
       "artists": [
         {
           "id": 12047599,
@@ -883,6 +1452,29 @@
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=416193908"
+    },
+    {
+      "id": 616363640,
+      "name": "声生不息·天涯共此时 第5期",
+      "artists": [
+        {
+          "id": 52391958,
+          "name": "声生不息·天涯共此时"
+        }
+      ],
+      "artist_names": [
+        "声生不息·天涯共此时"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 8,
+      "company": "芒果TV",
+      "pic_url": "https://p4.music.126.net/ONd7tg4zfe5JDmiwa4R_HQ==/109951174482309614.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616363640"
     },
     {
       "id": 415760575,
@@ -931,6 +1523,29 @@
       "url": "https://music.163.com/#/album?id=414724807"
     },
     {
+      "id": 415760571,
+      "name": "为何你执意要走",
+      "artists": [
+        {
+          "id": 33506568,
+          "name": "周一萌"
+        }
+      ],
+      "artist_names": [
+        "周一萌"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 2,
+      "company": "娱心悦耳",
+      "pic_url": "https://p3.music.126.net/6XGSyqtff2Si0OOgv-vrQA==/109951174466021741.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415760571"
+    },
+    {
       "id": 415995257,
       "name": "临沧爱",
       "artists": [
@@ -975,6 +1590,29 @@
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415774458"
+    },
+    {
+      "id": 415756402,
+      "name": "下一个明天",
+      "artists": [
+        {
+          "id": 30046849,
+          "name": "陈凯琳"
+        }
+      ],
+      "artist_names": [
+        "陈凯琳"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 2,
+      "company": "光羽+",
+      "pic_url": "https://p3.music.126.net/SSdHB47kT6HuFCd-cXzjdQ==/109951174466217103.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415756402"
     },
     {
       "id": 416150628,
@@ -1033,7 +1671,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "askey",
-      "pic_url": "https://p3.music.126.net/ysOM_A9yUXgPAwcLgX30ww==/109951174399909159.jpg",
+      "pic_url": "https://p4.music.126.net/ysOM_A9yUXgPAwcLgX30ww==/109951174399909159.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -1095,7 +1733,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "MAYOVERSE",
-      "pic_url": "https://p4.music.126.net/BDZT-tO6PE7BIZRZLE7lsw==/109951174429808118.jpg",
+      "pic_url": "https://p3.music.126.net/BDZT-tO6PE7BIZRZLE7lsw==/109951174429808118.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -1118,7 +1756,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Soursourtomato",
-      "pic_url": "https://p4.music.126.net/CYtqOXePu6bK50qaMR6WsQ==/109951174462157152.jpg",
+      "pic_url": "https://p3.music.126.net/CYtqOXePu6bK50qaMR6WsQ==/109951174462157152.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -1215,7 +1853,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "mayuta & KAFU",
-      "pic_url": "https://p3.music.126.net/aVWZJ9x6xYY2euRb69Z0uQ==/109951174371006803.jpg",
+      "pic_url": "https://p4.music.126.net/aVWZJ9x6xYY2euRb69Z0uQ==/109951174371006803.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1243,7 +1881,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "KARENT",
-      "pic_url": "https://p3.music.126.net/Xj3_LBdnk0Jkg6fRgA3vMA==/109951174418379389.jpg",
+      "pic_url": "https://p4.music.126.net/Xj3_LBdnk0Jkg6fRgA3vMA==/109951174418379389.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1266,7 +1904,7 @@
       "publish_date": "2026-12-18",
       "size": 30,
       "company": "Various Artists",
-      "pic_url": "https://p4.music.126.net/HMCXabcby4TlbtUSYt21Og==/109951174336260693.jpg",
+      "pic_url": "https://p3.music.126.net/HMCXabcby4TlbtUSYt21Og==/109951174336260693.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -1289,7 +1927,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Oyoidakibisu",
-      "pic_url": "https://p3.music.126.net/MUfTGVgs-BfTLP59jp5Abw==/109951174456328387.jpg",
+      "pic_url": "https://p4.music.126.net/MUfTGVgs-BfTLP59jp5Abw==/109951174456328387.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -1335,7 +1973,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Oyoidakibisu",
-      "pic_url": "https://p3.music.126.net/VnV_qWVg4lJ_N03Ynjmcnw==/109951174456329052.jpg",
+      "pic_url": "https://p4.music.126.net/VnV_qWVg4lJ_N03Ynjmcnw==/109951174456329052.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -1381,7 +2019,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "sorasumi",
-      "pic_url": "https://p3.music.126.net/wzyyH4KXIgDwzN4sijIG2Q==/109951174381189008.jpg",
+      "pic_url": "https://p4.music.126.net/wzyyH4KXIgDwzN4sijIG2Q==/109951174381189008.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -1404,12 +2042,50 @@
       "publish_date": "2026-12-18",
       "size": 19,
       "company": "Ninja Tune",
-      "pic_url": "https://p4.music.126.net/-fJIAb26CoiQs1ed4MieLg==/109951174473761806.jpg",
+      "pic_url": "https://p3.music.126.net/-fJIAb26CoiQs1ed4MieLg==/109951174473761806.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=416053985"
+    },
+    {
+      "id": 415781763,
+      "name": "xiho f/w",
+      "artists": [
+        {
+          "id": 129169097,
+          "name": "xiho"
+        },
+        {
+          "id": 1177053,
+          "name": "Jaguar中士"
+        },
+        {
+          "id": 34177676,
+          "name": "JAEHA"
+        },
+        {
+          "id": 31930085,
+          "name": "Trade L"
+        }
+      ],
+      "artist_names": [
+        "xiho",
+        "Jaguar中士",
+        "JAEHA",
+        "Trade L"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 8,
+      "company": "lost",
+      "pic_url": "https://p4.music.126.net/3D1F5S0kk_rFx9ws3zLKEg==/109951174466632867.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415781763"
     },
     {
       "id": 415097608,
@@ -1432,7 +2108,7 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "秀动发行",
-      "pic_url": "https://p3.music.126.net/IDzf5aTpnyEfPhvqTaOqyg==/109951174442007384.jpg",
+      "pic_url": "https://p4.music.126.net/IDzf5aTpnyEfPhvqTaOqyg==/109951174442007384.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -1488,7 +2164,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "emotional intelligence",
-      "pic_url": "https://p3.music.126.net/LnqnsdV0sp81A_zGb4CMZQ==/109951174397710866.jpg",
+      "pic_url": "https://p4.music.126.net/LnqnsdV0sp81A_zGb4CMZQ==/109951174397710866.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -1534,12 +2210,35 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "pink!pink!pink!",
-      "pic_url": "https://p3.music.126.net/BlX1h-mD1YCtTjPoW7QW1Q==/109951174409831945.jpg",
+      "pic_url": "https://p4.music.126.net/BlX1h-mD1YCtTjPoW7QW1Q==/109951174409831945.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=414015294"
+    },
+    {
+      "id": 415554539,
+      "name": "my seat",
+      "artists": [
+        {
+          "id": 12534263,
+          "name": "朱宇宰"
+        }
+      ],
+      "artist_names": [
+        "朱宇宰"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 5,
+      "company": "Kakao Entertainment Corp.",
+      "pic_url": "https://p3.music.126.net/PlvzO_XfsAarz06Md2LuEg==/109951174460751187.jpg",
+      "sub_type": "录音室版",
+      "type": "EP",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415554539"
     },
     {
       "id": 413702654,
@@ -1585,7 +2284,7 @@
       "publish_date": "2026-12-18",
       "size": 15,
       "company": "Hitmaker Music Group",
-      "pic_url": "https://p3.music.126.net/aEVWY4kKva8RdjWslY2Ogg==/109951174402354654.jpg",
+      "pic_url": "https://p4.music.126.net/aEVWY4kKva8RdjWslY2Ogg==/109951174402354654.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -1608,7 +2307,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Anees LLC",
-      "pic_url": "https://p4.music.126.net/eb0667Dh5AAG6ZEsCVAXRw==/109951174464795196.jpg",
+      "pic_url": "https://p3.music.126.net/eb0667Dh5AAG6ZEsCVAXRw==/109951174464795196.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1701,7 +2400,7 @@
       "publish_date": "2026-12-18",
       "size": 14,
       "company": "Puntilla Music",
-      "pic_url": "https://p3.music.126.net/F1xnBHPeIFJOxLpLnSdFHA==/109951174440084187.jpg",
+      "pic_url": "https://p4.music.126.net/F1xnBHPeIFJOxLpLnSdFHA==/109951174440084187.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -1732,6 +2431,52 @@
       "url": "https://music.163.com/#/album?id=415827034"
     },
     {
+      "id": 416289103,
+      "name": "Winter Vibes 2027",
+      "artists": [
+        {
+          "id": "104700",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 79,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p4.music.126.net/V-jyURvq162D2XnGGWxn4Q==/109951174480892166.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=416289103"
+    },
+    {
+      "id": 410535488,
+      "name": "Willow",
+      "artists": [
+        {
+          "id": 70840,
+          "name": "Passenger"
+        }
+      ],
+      "artist_names": [
+        "Passenger"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "Nettwerk Music Group",
+      "pic_url": "https://p3.music.126.net/Bkjgz7GFBVaEoJbxhgzqRw==/109951174304518188.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=410535488"
+    },
+    {
       "id": 414813366,
       "name": "Who Am I Without You",
       "artists": [
@@ -1757,7 +2502,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Ophelia Records",
-      "pic_url": "https://p3.music.126.net/jpeWp-Dh487H3WLHVfn5Kg==/109951174433821234.jpg",
+      "pic_url": "https://p4.music.126.net/jpeWp-Dh487H3WLHVfn5Kg==/109951174433821234.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -1780,7 +2525,7 @@
       "publish_date": "2026-12-18",
       "size": 20,
       "company": "Crucast",
-      "pic_url": "https://p3.music.126.net/HWrdz-_dRLFnYwc71QbjvA==/109951174442755786.jpg",
+      "pic_url": "https://p4.music.126.net/HWrdz-_dRLFnYwc71QbjvA==/109951174442755786.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -1792,8 +2537,8 @@
       "name": "Way To Go (Alan Walker Remix)",
       "artists": [
         {
-          "id": "126575747",
-          "name": "Empire Of The Sun"
+          "id": "32708",
+          "name": "Empire of the Sun"
         },
         {
           "id": "1045123",
@@ -1801,14 +2546,14 @@
         }
       ],
       "artist_names": [
-        "Empire Of The Sun",
+        "Empire of the Sun",
         "Alan Walker"
       ],
       "publish_time": 1797523200000,
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "EMI Recorded Music Australia Pty Ltd",
-      "pic_url": "https://p4.music.126.net/mSpdY9JxIygT1cCm6fhmHQ==/109951174479078462.jpg",
+      "pic_url": "https://p3.music.126.net/mSpdY9JxIygT1cCm6fhmHQ==/109951174479078462.jpg",
       "sub_type": "Remix",
       "type": "Single",
       "status": null,
@@ -1892,7 +2637,7 @@
       "publish_date": "2026-12-18",
       "size": 28,
       "company": "Ori Uplift Radio",
-      "pic_url": "https://p4.music.126.net/y61RuQ70rSO6-o9fkBfnQw==/109951174475753599.jpg",
+      "pic_url": "https://p3.music.126.net/y61RuQ70rSO6-o9fkBfnQw==/109951174475753599.jpg",
       "sub_type": "伴奏版",
       "type": "专辑",
       "status": null,
@@ -1938,7 +2683,7 @@
       "publish_date": "2026-12-18",
       "size": 20,
       "company": "Disposal Music Vibes",
-      "pic_url": "https://p4.music.126.net/FkbJGcPfquUKqp5iUWA3wg==/109951174436626684.jpg",
+      "pic_url": "https://p3.music.126.net/FkbJGcPfquUKqp5iUWA3wg==/109951174436626684.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -1971,7 +2716,7 @@
       "publish_date": "2026-12-18",
       "size": 4,
       "company": "Flashover Recordings",
-      "pic_url": "https://p4.music.126.net/_rYkt10r4JVXZdry9D6ryA==/109951174397370759.jpg",
+      "pic_url": "https://p3.music.126.net/_rYkt10r4JVXZdry9D6ryA==/109951174397370759.jpg",
       "sub_type": "Remix",
       "type": "EP",
       "status": null,
@@ -2009,7 +2754,7 @@
       "publish_date": "2026-12-18",
       "size": 4,
       "company": "埋葬落日",
-      "pic_url": "https://p3.music.126.net/jL9MYV3gIckZ5MCTStYF9w==/109951174471514559.jpg",
+      "pic_url": "https://p4.music.126.net/jL9MYV3gIckZ5MCTStYF9w==/109951174471514559.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": null,
@@ -2032,7 +2777,7 @@
       "publish_date": "2026-12-18",
       "size": 10,
       "company": "Sound Biscuit",
-      "pic_url": "https://p3.music.126.net/Ee2-zXFbIUOTIjX3PBLpgA==/109951174227373055.jpg",
+      "pic_url": "https://p4.music.126.net/Ee2-zXFbIUOTIjX3PBLpgA==/109951174227373055.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -2083,7 +2828,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Charly Barahona",
-      "pic_url": "https://p3.music.126.net/P806knDoFDBLFpMjooEJNQ==/109951174291839582.jpg",
+      "pic_url": "https://p4.music.126.net/P806knDoFDBLFpMjooEJNQ==/109951174291839582.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -2129,7 +2874,7 @@
       "publish_date": "2026-12-18",
       "size": 35,
       "company": "Aggressive Records",
-      "pic_url": "https://p4.music.126.net/JmHDTRb_4FuYALQ25vH3mA==/109951174475748607.jpg",
+      "pic_url": "https://p3.music.126.net/JmHDTRb_4FuYALQ25vH3mA==/109951174475748607.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -2157,7 +2902,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Bounce & Bass",
-      "pic_url": "https://p3.music.126.net/eFQUeQBjnvAU9kqWU-5Fcw==/109951174422111531.jpg",
+      "pic_url": "https://p4.music.126.net/eFQUeQBjnvAU9kqWU-5Fcw==/109951174422111531.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -2180,7 +2925,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "独立发行",
-      "pic_url": "https://p3.music.126.net/lNTLIS7ffiZAzhfbr0vvpQ==/109951174476847069.jpg",
+      "pic_url": "https://p4.music.126.net/lNTLIS7ffiZAzhfbr0vvpQ==/109951174476847069.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -2203,7 +2948,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Psycho Records",
-      "pic_url": "https://p3.music.126.net/SJthAPS4qb7uL5f8bHBXsw==/109951172872276847.jpg",
+      "pic_url": "https://p4.music.126.net/SJthAPS4qb7uL5f8bHBXsw==/109951172872276847.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -2295,7 +3040,7 @@
       "publish_date": "2026-12-18",
       "size": 7,
       "company": "华纳音乐",
-      "pic_url": "https://p3.music.126.net/ZlsLXAe183TwJDFi3u2lJQ==/109951174466457555.jpg",
+      "pic_url": "https://p4.music.126.net/ZlsLXAe183TwJDFi3u2lJQ==/109951174466457555.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -2336,7 +3081,7 @@
       "publish_date": "2026-12-18",
       "size": 5,
       "company": "Creative Sounds - The Stomach",
-      "pic_url": "https://p4.music.126.net/cv_md7IPPpPWmC03JSL_7Q==/109951174474681840.jpg",
+      "pic_url": "https://p3.music.126.net/cv_md7IPPpPWmC03JSL_7Q==/109951174474681840.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": null,
@@ -2466,7 +3211,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "华纳音乐",
-      "pic_url": "https://p4.music.126.net/WKEVrMjp8rv8hD8DE_-_pg==/109951174466656813.jpg",
+      "pic_url": "https://p3.music.126.net/WKEVrMjp8rv8hD8DE_-_pg==/109951174466656813.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -2489,7 +3234,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "santilavadenz",
-      "pic_url": "https://p4.music.126.net/YbbmtrHr_h24iVPoSvGfjA==/109951174351450612.jpg",
+      "pic_url": "https://p3.music.126.net/YbbmtrHr_h24iVPoSvGfjA==/109951174351450612.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -2540,7 +3285,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "华纳音乐",
-      "pic_url": "https://p4.music.126.net/tALgef6s11KHUjm7T9UOjA==/109951174466548792.jpg",
+      "pic_url": "https://p3.music.126.net/tALgef6s11KHUjm7T9UOjA==/109951174466548792.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -2587,7 +3332,7 @@
       "publish_date": "2026-12-18",
       "size": 5,
       "company": "ROMANCEPLANET",
-      "pic_url": "https://p3.music.126.net/TCHh3M-oLiJChoeJmqPUjA==/109951174432983533.jpg",
+      "pic_url": "https://p4.music.126.net/TCHh3M-oLiJChoeJmqPUjA==/109951174432983533.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": null,
@@ -2661,7 +3406,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Konsta Mikkonen",
-      "pic_url": "https://p4.music.126.net/84MvDcyB2JzL5KRI39v3BQ==/109951174422123716.jpg",
+      "pic_url": "https://p3.music.126.net/84MvDcyB2JzL5KRI39v3BQ==/109951174422123716.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -2684,7 +3429,7 @@
       "publish_date": "2026-12-18",
       "size": 20,
       "company": "LuPS Records",
-      "pic_url": "https://p3.music.126.net/y5ZLCBUXPQUcuWPi1htfdg==/109951174379601283.jpg",
+      "pic_url": "https://p4.music.126.net/y5ZLCBUXPQUcuWPi1htfdg==/109951174379601283.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -2707,7 +3452,7 @@
       "publish_date": "2026-12-18",
       "size": 10,
       "company": "Inu",
-      "pic_url": "https://p3.music.126.net/99ufDgGKZO-oDZqw6WbLwg==/109951174460584658.jpg",
+      "pic_url": "https://p4.music.126.net/99ufDgGKZO-oDZqw6WbLwg==/109951174460584658.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -2772,6 +3517,29 @@
       "url": "https://music.163.com/#/album?id=409743966"
     },
     {
+      "id": 412900048,
+      "name": "Push It",
+      "artists": [
+        {
+          "id": "30298784",
+          "name": "Andrew A"
+        }
+      ],
+      "artist_names": [
+        "Andrew A"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "On The Way Records",
+      "pic_url": "https://p3.music.126.net/fTRJKiGrPAH69ucSY7iFog==/109951174376535475.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=412900048"
+    },
+    {
       "id": 407985913,
       "name": "Plug Out",
       "artists": [
@@ -2792,7 +3560,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Crossfire Entertainment",
-      "pic_url": "https://p3.music.126.net/Wr-K3yJplBg4xJpfagZ-Lg==/109951174228959713.jpg",
+      "pic_url": "https://p4.music.126.net/Wr-K3yJplBg4xJpfagZ-Lg==/109951174228959713.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -2825,7 +3593,7 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "Armada Music",
-      "pic_url": "https://p3.music.126.net/vG4f4R8Rf5XNPZbfZNlEYw==/109951174394125567.jpg",
+      "pic_url": "https://p4.music.126.net/vG4f4R8Rf5XNPZbfZNlEYw==/109951174394125567.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -2853,7 +3621,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "APEXA",
-      "pic_url": "https://p3.music.126.net/KinViPGEuAB5OZFq0_3FfA==/109951174411409651.jpg",
+      "pic_url": "https://p4.music.126.net/KinViPGEuAB5OZFq0_3FfA==/109951174411409651.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -2905,7 +3673,7 @@
       "publish_date": "2026-12-18",
       "size": 15,
       "company": "Suanda Music Radio",
-      "pic_url": "https://p4.music.126.net/h7adEOTEWWw9g3pUmPF8iQ==/109951174446306690.jpg",
+      "pic_url": "https://p3.music.126.net/h7adEOTEWWw9g3pUmPF8iQ==/109951174446306690.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -2941,6 +3709,29 @@
       "url": "https://music.163.com/#/album?id=411944903"
     },
     {
+      "id": 415754141,
+      "name": "One Last Dance",
+      "artists": [
+        {
+          "id": 32796549,
+          "name": "池约翰C.J"
+        }
+      ],
+      "artist_names": [
+        "池约翰C.J"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "海蝶音乐",
+      "pic_url": "https://p3.music.126.net/dS7V2EsrcdnBG-Xl_IBmeA==/109951174466179613.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415754141"
+    },
+    {
       "id": 416272329,
       "name": "ODYSSEY (Remixes)",
       "artists": [
@@ -2956,7 +3747,7 @@
       "publish_date": "2026-12-18",
       "size": 46,
       "company": "Illenium, LLC",
-      "pic_url": "https://p3.music.126.net/pHgUg_itUm7U_Iju-MHfwQ==/109951174479202028.jpg",
+      "pic_url": "https://p4.music.126.net/CCU1ueDyQIwIshbrkWde_g==/109951174482065279.jpg",
       "sub_type": "Remix",
       "type": "专辑",
       "status": null,
@@ -3007,7 +3798,7 @@
       "publish_date": "2026-12-18",
       "size": 22,
       "company": "Nocturnal Knights Music",
-      "pic_url": "https://p3.music.126.net/KQa0seyJWXion0dVf8LweA==/109951174336471158.jpg",
+      "pic_url": "https://p4.music.126.net/KQa0seyJWXion0dVf8LweA==/109951174336471158.jpg",
       "sub_type": "录音室版",
       "type": "精选集",
       "status": null,
@@ -3053,7 +3844,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Sansyo Tsukikage",
-      "pic_url": "https://p4.music.126.net/9rrgtLM72rhpIZWwaodNVg==/109951174429646914.jpg",
+      "pic_url": "https://p3.music.126.net/9rrgtLM72rhpIZWwaodNVg==/109951174429646914.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -3178,7 +3969,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Kiru",
-      "pic_url": "https://p3.music.126.net/zNl11eGu6DJ9S-K-QpWpKw==/109951174460083041.jpg",
+      "pic_url": "https://p4.music.126.net/zNl11eGu6DJ9S-K-QpWpKw==/109951174460083041.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -3428,6 +4219,10 @@
         {
           "id": "29444",
           "name": "ARE WE DREAMING"
+        },
+        {
+          "id": "93062",
+          "name": "Brian Tyler"
         }
       ],
       "artist_names": [
@@ -3549,7 +4344,7 @@
       "publish_date": "2026-12-18",
       "size": 20,
       "company": "Disposal Music Vibes",
-      "pic_url": "https://p3.music.126.net/XOkPK6Ze5YblMK18EaAmUQ==/109951174435091975.jpg",
+      "pic_url": "https://p4.music.126.net/XOkPK6Ze5YblMK18EaAmUQ==/109951174435091975.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -3572,7 +4367,7 @@
       "publish_date": "2026-12-18",
       "size": 20,
       "company": "Master Session",
-      "pic_url": "https://p4.music.126.net/jQXPgJJ05ys72ektvZRvCA==/109951174433721986.jpg",
+      "pic_url": "https://p3.music.126.net/jQXPgJJ05ys72ektvZRvCA==/109951174433721986.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -3697,7 +4492,7 @@
       "publish_date": "2026-12-18",
       "size": 24,
       "company": "Various Artists",
-      "pic_url": "https://p4.music.126.net/tlz1l4o_jy7CG87YDy_NmA==/109951174471129930.jpg",
+      "pic_url": "https://p3.music.126.net/tlz1l4o_jy7CG87YDy_NmA==/109951174471129930.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -3720,7 +4515,7 @@
       "publish_date": "2026-12-18",
       "size": 3,
       "company": "MORE BASS MORE GOOD",
-      "pic_url": "https://p3.music.126.net/rtIN5os0zZ56ZV4GaUzusw==/109951174316236798.jpg",
+      "pic_url": "https://p4.music.126.net/rtIN5os0zZ56ZV4GaUzusw==/109951174316236798.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -3766,7 +4561,7 @@
       "publish_date": "2026-12-18",
       "size": 14,
       "company": "LoveThatBass",
-      "pic_url": "https://p3.music.126.net/8UFR3-uDXndINyqKf-AnAw==/109951174383605865.jpg",
+      "pic_url": "https://p4.music.126.net/8UFR3-uDXndINyqKf-AnAw==/109951174383605865.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -3789,7 +4584,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "GHOST MUSIC",
-      "pic_url": "https://p3.music.126.net/A4rTMi8sUnrWNdkKWVNskg==/109951174457733471.jpg",
+      "pic_url": "https://p4.music.126.net/A4rTMi8sUnrWNdkKWVNskg==/109951174457733471.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -3845,7 +4640,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "华纳音乐",
-      "pic_url": "https://p4.music.126.net/MELNrcAfTFqq1fbVpU1eZA==/109951174478359624.jpg",
+      "pic_url": "https://p3.music.126.net/MELNrcAfTFqq1fbVpU1eZA==/109951174478359624.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -3868,7 +4663,7 @@
       "publish_date": "2026-12-18",
       "size": 4,
       "company": "华纳音乐",
-      "pic_url": "https://p3.music.126.net/GKSl-kl5T323JGv2ZIJA_Q==/109951174434177853.jpg",
+      "pic_url": "https://p4.music.126.net/GKSl-kl5T323JGv2ZIJA_Q==/109951174434177853.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": null,
@@ -3891,7 +4686,7 @@
       "publish_date": "2026-12-18",
       "size": 5,
       "company": "INTUNEZ MUSIC",
-      "pic_url": "https://p3.music.126.net/tTUhjbGFKmqOC-0DchCiwA==/109951174418757937.jpg",
+      "pic_url": "https://p4.music.126.net/tTUhjbGFKmqOC-0DchCiwA==/109951174418757937.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": 1,
@@ -3968,6 +4763,29 @@
       "url": "https://music.163.com/#/album?id=414903735"
     },
     {
+      "id": 409790368,
+      "name": "How Did You Save Me (from Maxton Hall)",
+      "artists": [
+        {
+          "id": 12048173,
+          "name": "SYML"
+        }
+      ],
+      "artist_names": [
+        "SYML"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "Nettwerk Music Group",
+      "pic_url": "https://p4.music.126.net/erp2CS6HTpcrAzM8M0hfbQ==/109951174280507919.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=409790368"
+    },
+    {
       "id": 415090833,
       "name": "House Keeping",
       "artists": [
@@ -4006,7 +4824,7 @@
       "publish_date": "2026-12-18",
       "size": 20,
       "company": "Fashion Deep",
-      "pic_url": "https://p4.music.126.net/TP1LpWvjaYNm392-WPzPbQ==/109951174433900037.jpg",
+      "pic_url": "https://p3.music.126.net/TP1LpWvjaYNm392-WPzPbQ==/109951174433900037.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -4057,7 +4875,7 @@
       "publish_date": "2026-12-18",
       "size": 8,
       "company": "Liquicity Records",
-      "pic_url": "https://p4.music.126.net/z2p3dZcPLUYArVO84BRrPA==/109951174217089256.jpg",
+      "pic_url": "https://p3.music.126.net/z2p3dZcPLUYArVO84BRrPA==/109951174217089256.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -4116,6 +4934,52 @@
       "url": "https://music.163.com/#/album?id=416118357"
     },
     {
+      "id": 411176501,
+      "name": "Hallelujah Anyhow",
+      "artists": [
+        {
+          "id": 35947,
+          "name": "Joshua Hyslop"
+        }
+      ],
+      "artist_names": [
+        "Joshua Hyslop"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "Nettwerk Music Group",
+      "pic_url": "https://p4.music.126.net/59hQgkP-Zz8VD4wbudobKg==/109951174321840548.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=411176501"
+    },
+    {
+      "id": 416288760,
+      "name": "Génération Dance",
+      "artists": [
+        {
+          "id": "104700",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 40,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p3.music.126.net/erVMmnT0C5_YpG3-MMd1ew==/109951174480878014.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=416288760"
+    },
+    {
       "id": 415771254,
       "name": "Gimme That Shit Hard",
       "artists": [
@@ -4136,7 +5000,7 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "华纳音乐",
-      "pic_url": "https://p4.music.126.net/R9eJECq6hdEfpyeorlyeVA==/109951174466452210.jpg",
+      "pic_url": "https://p3.music.126.net/A6du29mp3JA7zt0ypM9mMg==/109951174482030765.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -4219,7 +5083,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "太合麦田（天津）音乐有限公司",
-      "pic_url": "https://p3.music.126.net/JhtoCfYjy6kle6iKoIZaNg==/109951174467630866.jpg",
+      "pic_url": "https://p4.music.126.net/JhtoCfYjy6kle6iKoIZaNg==/109951174467630866.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -4247,7 +5111,7 @@
       "publish_date": "2026-12-18",
       "size": 6,
       "company": "utumiyqcom & HASEBE EBI",
-      "pic_url": "https://p4.music.126.net/fopvCJUHVfDeoBcW7KgAqg==/109951174456163755.jpg",
+      "pic_url": "https://p3.music.126.net/fopvCJUHVfDeoBcW7KgAqg==/109951174456163755.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": null,
@@ -4303,7 +5167,7 @@
       "publish_date": "2026-12-18",
       "size": 6,
       "company": "Y9",
-      "pic_url": "https://p3.music.126.net/paaP-6GWUXmSn4ffhH42-w==/109951174475682577.jpg",
+      "pic_url": "https://p4.music.126.net/paaP-6GWUXmSn4ffhH42-w==/109951174475682577.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": null,
@@ -4326,7 +5190,7 @@
       "publish_date": "2026-12-18",
       "size": 4,
       "company": "Soulvent Records",
-      "pic_url": "https://p3.music.126.net/1YejvXMuAzwjVaZmRb_gkw==/109951174107504769.jpg",
+      "pic_url": "https://p4.music.126.net/1YejvXMuAzwjVaZmRb_gkw==/109951174107504769.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": null,
@@ -4354,7 +5218,7 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "ASOBINOTES",
-      "pic_url": "https://p3.music.126.net/V5mFqDiUj7VWoZUWHjbmUA==/109951174440424481.jpg",
+      "pic_url": "https://p4.music.126.net/V5mFqDiUj7VWoZUWHjbmUA==/109951174440424481.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -4377,7 +5241,7 @@
       "publish_date": "2026-12-18",
       "size": 31,
       "company": "Enhanced Progressive",
-      "pic_url": "https://p4.music.126.net/9l0-Uc9ECkSILpll_-bSQg==/109951174310371256.jpg",
+      "pic_url": "https://p3.music.126.net/9l0-Uc9ECkSILpll_-bSQg==/109951174310371256.jpg",
       "sub_type": "录音室版",
       "type": "精选集",
       "status": null,
@@ -4545,7 +5409,7 @@
       "publish_date": "2026-12-18",
       "size": 12,
       "company": "Demons Above Collective",
-      "pic_url": "https://p3.music.126.net/3goW0I9OXanrCQWLZwvGAQ==/109951174393631650.jpg",
+      "pic_url": "https://p4.music.126.net/3goW0I9OXanrCQWLZwvGAQ==/109951174393631650.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -4591,12 +5455,58 @@
       "publish_date": "2026-12-18",
       "size": 20,
       "company": "Disposal Music Vibes",
-      "pic_url": "https://p4.music.126.net/KvMC7HDBSzc-xD-MrpvL2A==/109951174434428786.jpg",
+      "pic_url": "https://p3.music.126.net/KvMC7HDBSzc-xD-MrpvL2A==/109951174434428786.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=414842895"
+    },
+    {
+      "id": 412379986,
+      "name": "Dancing Baby",
+      "artists": [
+        {
+          "id": 59922234,
+          "name": "探长"
+        }
+      ],
+      "artist_names": [
+        "探长"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 2,
+      "company": "大事发声",
+      "pic_url": "https://p4.music.126.net/snbpUBhXl7iW6iA0kHc4Pw==/109951174357094892.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=412379986"
+    },
+    {
+      "id": 415994783,
+      "name": "DMRV 26FW",
+      "artists": [
+        {
+          "id": "57815915",
+          "name": "DJMAX Entertainment"
+        }
+      ],
+      "artist_names": [
+        "DJMAX Entertainment"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 12,
+      "company": "NHN BUGS",
+      "pic_url": "https://p3.music.126.net/qF83fyWPzN_sIXwEYDYnBQ==/109951174471965744.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415994783"
     },
     {
       "id": 413366297,
@@ -4614,12 +5524,35 @@
       "publish_date": "2026-12-18",
       "size": 31,
       "company": "Eatbrain",
-      "pic_url": "https://p4.music.126.net/7Uxm0SEVrWJGAOVHRHowSw==/109951174388422996.jpg",
+      "pic_url": "https://p3.music.126.net/7Uxm0SEVrWJGAOVHRHowSw==/109951174388422996.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=413366297"
+    },
+    {
+      "id": 415555234,
+      "name": "DAMMIT",
+      "artists": [
+        {
+          "id": 123630,
+          "name": "GooseBumps"
+        }
+      ],
+      "artist_names": [
+        "GooseBumps"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 2,
+      "company": "Kakao Entertainment Corp.",
+      "pic_url": "https://p3.music.126.net/9KSLfyfHKcMmghM01Lq_dg==/109951174460747815.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415555234"
     },
     {
       "id": 409149959,
@@ -4724,6 +5657,29 @@
       "url": "https://music.163.com/#/album?id=407522705"
     },
     {
+      "id": 414648974,
+      "name": "Christmases",
+      "artists": [
+        {
+          "id": 30623676,
+          "name": "NIve"
+        }
+      ],
+      "artist_names": [
+        "NIve"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 4,
+      "company": "Chapter M",
+      "pic_url": "https://p3.music.126.net/Wxew_gKJPa8eqE0eHIUyQg==/109951174429508739.jpg",
+      "sub_type": "录音室版",
+      "type": "EP",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414648974"
+    },
+    {
       "id": 392272721,
       "name": "Christmas Deep House Music 2026",
       "artists": [
@@ -4739,7 +5695,7 @@
       "publish_date": "2026-12-18",
       "size": 10,
       "company": "House Furia",
-      "pic_url": "https://p3.music.126.net/I3QKeWzA6tv5jIVXXadDdA==/109951173742542849.jpg",
+      "pic_url": "https://p4.music.126.net/I3QKeWzA6tv5jIVXXadDdA==/109951173742542849.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -4772,7 +5728,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "KARENT",
-      "pic_url": "https://p4.music.126.net/OECUEY5hCFsOhjvR6WZUlQ==/109951174418376432.jpg",
+      "pic_url": "https://p3.music.126.net/OECUEY5hCFsOhjvR6WZUlQ==/109951174418376432.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -4784,12 +5740,16 @@
       "name": "Bound To Be Together (Plutian Remix)",
       "artists": [
         {
-          "id": "12550144",
+          "id": "61448471",
           "name": "LESSISLESS"
         },
         {
-          "id": "1078194",
+          "id": "12550144",
           "name": "Hazers"
+        },
+        {
+          "id": "1078194",
+          "name": "Plutian"
         }
       ],
       "artist_names": [
@@ -4801,7 +5761,7 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "COSPIRE",
-      "pic_url": "https://p3.music.126.net/A-R-AErAe7E5wztLUj6skg==/109951174478254250.jpg",
+      "pic_url": "https://p4.music.126.net/A-R-AErAe7E5wztLUj6skg==/109951174478254250.jpg",
       "sub_type": "Remix",
       "type": "Single",
       "status": null,
@@ -4824,12 +5784,35 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "Love & Other",
-      "pic_url": "https://p3.music.126.net/u_xjlNCAMaVQu6e5M9SojA==/109951174341109793.jpg",
+      "pic_url": "https://p4.music.126.net/u_xjlNCAMaVQu6e5M9SojA==/109951174341109793.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=411796145"
+    },
+    {
+      "id": 415089391,
+      "name": "Blue Under Black",
+      "artists": [
+        {
+          "id": 52828225,
+          "name": "MOON SHARK"
+        }
+      ],
+      "artist_names": [
+        "MOON SHARK"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "Moon Shark Co., Ltd.",
+      "pic_url": "https://p3.music.126.net/_8fBCxRXfLAzMB6kWSKQIg==/109951174441756594.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415089391"
     },
     {
       "id": 414740855,
@@ -4898,7 +5881,7 @@
       "publish_date": "2026-12-18",
       "size": 11,
       "company": "Moon Harbour",
-      "pic_url": "https://p3.music.126.net/Awq0DSKL4WWKaHazR2e6aA==/109951174419455078.jpg",
+      "pic_url": "https://p4.music.126.net/Awq0DSKL4WWKaHazR2e6aA==/109951174419455078.jpg",
       "sub_type": "录音室版",
       "type": "精选集",
       "status": null,
@@ -5012,6 +5995,29 @@
       "url": "https://music.163.com/#/album?id=416289039"
     },
     {
+      "id": 414886589,
+      "name": "Baby, can’t you see?",
+      "artists": [
+        {
+          "id": 28387497,
+          "name": "Chan (찬)"
+        }
+      ],
+      "artist_names": [
+        "Chan (찬)"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "BLESSFOR",
+      "pic_url": "https://p4.music.126.net/fAyXmaO4pc7-i7adGpmTSA==/109951174435386601.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=414886589"
+    },
+    {
       "id": 415135901,
       "name": "BIG BEAT BLASTER",
       "artists": [
@@ -5078,7 +6084,7 @@
       "publish_date": "2026-12-18",
       "size": 6,
       "company": "Mechanical Synthetic Orchestra",
-      "pic_url": "https://p4.music.126.net/LOlCAHikEt5PI-_Hse1E_Q==/109951174423806778.jpg",
+      "pic_url": "https://p3.music.126.net/LOlCAHikEt5PI-_Hse1E_Q==/109951174423806778.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": null,
@@ -5101,7 +6107,7 @@
       "publish_date": "2026-12-18",
       "size": 27,
       "company": "House Groove Six",
-      "pic_url": "https://p4.music.126.net/gElYNEdZVBu0X9Yg75Bnog==/109951174298474554.jpg",
+      "pic_url": "https://p3.music.126.net/gElYNEdZVBu0X9Yg75Bnog==/109951174298474554.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -5175,30 +6181,12 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "Toolroom",
-      "pic_url": "https://p4.music.126.net/QqR-QyK0Xcpjl9oKi5hKgw==/109951174318462629.jpg",
+      "pic_url": "https://p3.music.126.net/QqR-QyK0Xcpjl9oKi5hKgw==/109951174318462629.jpg",
       "sub_type": "Remix",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=411070480"
-    },
-    {
-      "id": 415708818,
-      "name": "Anjunadeep The Yearbook 2026",
-      "artists": [],
-      "artist_names": [
-        "Various Artists"
-      ],
-      "publish_time": 1797523200000,
-      "publish_date": "2026-12-18",
-      "size": 70,
-      "company": "Anjunadeep",
-      "pic_url": "https://p4.music.126.net/HVD7AgauteXcD2R92L9YJw==/109951174465074518.jpg",
-      "sub_type": "录音室版",
-      "type": "专辑",
-      "status": null,
-      "description": "",
-      "url": "https://music.163.com/#/album?id=415708818"
     },
     {
       "id": 415704771,
@@ -5219,6 +6207,24 @@
       "url": "https://music.163.com/#/album?id=415704771"
     },
     {
+      "id": 415708818,
+      "name": "Anjunadeep The Yearbook 2026",
+      "artists": [],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 70,
+      "company": "Anjunadeep",
+      "pic_url": "https://p4.music.126.net/HVD7AgauteXcD2R92L9YJw==/109951174465074518.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415708818"
+    },
+    {
       "id": 415704860,
       "name": "Anjunabeats The Yearbook 2026",
       "artists": [],
@@ -5229,7 +6235,7 @@
       "publish_date": "2026-12-18",
       "size": 32,
       "company": "Anjunabeats",
-      "pic_url": "https://p3.music.126.net/DHnjCC5RRl1V1DNyo1Bdtw==/109951174464996562.jpg",
+      "pic_url": "https://p4.music.126.net/DHnjCC5RRl1V1DNyo1Bdtw==/109951174464996562.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
@@ -5268,6 +6274,34 @@
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415568729"
+    },
+    {
+      "id": 616357322,
+      "name": "Anemoia",
+      "artists": [
+        {
+          "id": "37658666",
+          "name": "Katia Krow"
+        },
+        {
+          "id": "57472020",
+          "name": "Orkun A."
+        }
+      ],
+      "artist_names": [
+        "Katia Krow",
+        "Orkun A."
+      ],
+      "publish_time": 1797523200000,
+      "publish_date": "2026-12-18",
+      "size": 1,
+      "company": "Kay Krow Records",
+      "pic_url": "https://p3.music.126.net/J2BZcwnBDNvCs9P-rt2LcA==/109951174482208843.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616357322"
     },
     {
       "id": 413636784,
@@ -5341,7 +6375,7 @@
       "publish_date": "2026-12-18",
       "size": 1,
       "company": "Clean Energy",
-      "pic_url": "https://p4.music.126.net/NbXlj5Szm5CVeC89N4E6dQ==/109951174439619199.jpg",
+      "pic_url": "https://p3.music.126.net/NbXlj5Szm5CVeC89N4E6dQ==/109951174439619199.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -5371,7 +6405,7 @@
       "publish_date": "2026-12-18",
       "size": 2,
       "company": "DWANGO Co., Ltd. / Nebula17",
-      "pic_url": "https://p4.music.126.net/OaRkvRjCqdIrUk0VWog1gg==/109951174446209115.jpg",
+      "pic_url": "https://p3.music.126.net/OaRkvRjCqdIrUk0VWog1gg==/109951174446209115.jpg",
       "sub_type": "Remix",
       "type": "Single",
       "status": null,
@@ -5463,7 +6497,7 @@
       "publish_date": "2026-12-18",
       "size": 10,
       "company": "HIGHER STATES",
-      "pic_url": "https://p3.music.126.net/eukZ6Djb-LmPfVPaXKvQ5A==/109951174280125631.jpg",
+      "pic_url": "https://p4.music.126.net/eukZ6Djb-LmPfVPaXKvQ5A==/109951174280125631.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": null,
