@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T04:41:23.710061+08:00",
-  "count": 69,
+  "generated_at": "2026-12-19T07:55:49.825891+08:00",
+  "count": 81,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -13,7 +13,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 15,
+        "target_count": 17,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -41,7 +41,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 0,
+        "target_count": 1,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -69,7 +69,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 4,
+        "target_count": 5,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -99,7 +99,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 10,
+        "target_count": 11,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -155,8 +155,8 @@
         "华语群星"
       ],
       "queries_ok": 8,
-      "search_candidates": 633,
-      "verified_target_count": 8,
+      "search_candidates": 631,
+      "verified_target_count": 11,
       "errors": [
         "华语群星: /search 请求失败：/search GET/POST 405"
       ]
@@ -172,26 +172,54 @@
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1797624951.5308347,
+        "saved_at": 1797636387.7999616,
         "source": "live"
       },
       "relations": 88438,
-      "new_album_candidates": 158,
-      "unique_albums": 40372,
-      "detail_success": 40371,
+      "new_album_candidates": 159,
+      "unique_albums": 40375,
+      "detail_success": 40374,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1249,
+      "date_hit_albums": 1252,
       "verify_artists": 693,
       "owned_failures": 0,
-      "external_hits": 479,
-      "new_release_hits": 193,
+      "external_hits": 480,
+      "new_release_hits": 196,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 69
+    "unique_album_count": 81
   },
   "albums": [
+    {
+      "id": 413794140,
+      "name": "７年想",
+      "artists": [
+        {
+          "id": 59940577,
+          "name": "1UP Seseri"
+        },
+        {
+          "id": 47893107,
+          "name": "可不"
+        }
+      ],
+      "artist_names": [
+        "1UP Seseri",
+        "可不"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 5,
+      "company": "1UP Seseri & KAFU",
+      "pic_url": "https://p4.music.126.net/5VV3VVL3LUM8TmERFPQqIA==/109951174400790411.jpg",
+      "sub_type": "录音室版",
+      "type": "EP",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=413794140"
+    },
     {
       "id": 415746915,
       "name": "高烧的黄昏",
@@ -328,7 +356,7 @@
       "publish_date": "2026-12-19",
       "size": 1,
       "company": "",
-      "pic_url": "https://p4.music.126.net/2aC3Ge8joSfStQirHYoVQA==/109951174483988669.jpg",
+      "pic_url": "https://p3.music.126.net/2aC3Ge8joSfStQirHYoVQA==/109951174483988669.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -420,12 +448,40 @@
       "publish_date": "2026-12-19",
       "size": 2,
       "company": "蓝鲸Music",
-      "pic_url": "https://p3.music.126.net/r66Je5NzmLhLo4hguE-oHA==/109951174448148626.jpg",
+      "pic_url": "https://p4.music.126.net/r66Je5NzmLhLo4hguE-oHA==/109951174448148626.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=415265462"
+    },
+    {
+      "id": 415866452,
+      "name": "我推的歌 第八期",
+      "artists": [
+        {
+          "id": 29230903,
+          "name": "曹其浪"
+        },
+        {
+          "id": 12471927,
+          "name": "江皓南"
+        }
+      ],
+      "artist_names": [
+        "曹其浪",
+        "江皓南"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 4,
+      "company": "华纳音乐",
+      "pic_url": "http://p3.music.126.net/bQhDZQC7STVL5uPvCSIz9g==/109951174469360212.jpg",
+      "sub_type": "录音室版",
+      "type": "EP",
+      "status": 1,
+      "description": "《我推的歌》是一档全新原创推歌节目，这里有观点的交锋，也有作品的碰撞。\n年轻的歌手和创作人，将在这里这里创造华语流行音乐的新浪潮。",
+      "url": "https://music.163.com/#/album?id=415866452"
     },
     {
       "id": 411073495,
@@ -489,7 +545,7 @@
       "publish_date": "2026-12-19",
       "size": 1,
       "company": "网易·云上",
-      "pic_url": "https://p3.music.126.net/PD7p28W5gEO7MbEY3x1sWA==/109951174472940481.jpg",
+      "pic_url": "https://p4.music.126.net/PD7p28W5gEO7MbEY3x1sWA==/109951174472940481.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -683,7 +739,7 @@
       "publish_date": "2026-12-19",
       "size": 1,
       "company": "INDE COMPANY",
-      "pic_url": "https://p4.music.126.net/WrUTzOb1PoQU7-A68Y_3nQ==/109951174465368159.jpg",
+      "pic_url": "https://p3.music.126.net/WrUTzOb1PoQU7-A68Y_3nQ==/109951174465368159.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -939,6 +995,52 @@
       "url": "https://music.163.com/#/album?id=414850247"
     },
     {
+      "id": 616538712,
+      "name": "Новогодние песни 2027",
+      "artists": [
+        {
+          "id": "49260160",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 22,
+      "company": "Chemodanov Production",
+      "pic_url": "https://p4.music.126.net/KU6srOcfrB8aepwFW5nBcA==/109951174487814641.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616538712"
+    },
+    {
+      "id": 616547046,
+      "name": "А на черных ресницах",
+      "artists": [
+        {
+          "id": "49260160",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 19,
+      "company": "United Music Group",
+      "pic_url": "https://p3.music.126.net/3G_kwlRWo1LawEob3Ec5HQ==/109951174487927514.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616547046"
+    },
+    {
       "id": 415259758,
       "name": "cosmic emotion",
       "artists": [
@@ -985,6 +1087,39 @@
       "url": "https://music.163.com/#/album?id=414882450"
     },
     {
+      "id": 415868323,
+      "name": "What’s the matter",
+      "artists": [
+        {
+          "id": 12647577,
+          "name": "Shiloh Dynasty"
+        },
+        {
+          "id": 47770531,
+          "name": "BT"
+        },
+        {
+          "id": 49705283,
+          "name": "Balaniewkor Thangkhiew"
+        }
+      ],
+      "artist_names": [
+        "Shiloh Dynasty",
+        "BT",
+        "Balaniewkor Thangkhiew"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 1,
+      "company": "Create Capital",
+      "pic_url": "https://p4.music.126.net/MYqlzSs1S552bB9NO6oClQ==/109951174469412901.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=415868323"
+    },
+    {
       "id": 414057993,
       "name": "Top 5 Techno Track 2026",
       "artists": [
@@ -1006,6 +1141,29 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=414057993"
+    },
+    {
+      "id": 616534500,
+      "name": "Tibok at Tugtog",
+      "artists": [
+        {
+          "id": "104700",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 20,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p3.music.126.net/Dkxp7RAC94FfIhUkla33iw==/109951174487729571.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616534500"
     },
     {
       "id": 415951331,
@@ -1307,6 +1465,29 @@
       "url": "https://music.163.com/#/album?id=416192021"
     },
     {
+      "id": 616534434,
+      "name": "Labanan sa Beat: Electronic Gaming Music",
+      "artists": [
+        {
+          "id": "104700",
+          "name": "Various Artists"
+        }
+      ],
+      "artist_names": [
+        "Various Artists"
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 20,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p3.music.126.net/NFXEGJc9nhEC_N-b2Ngb3w==/109951174487727509.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616534434"
+    },
+    {
       "id": 415182089,
       "name": "L0$T My W4Y T0 N0W#3R3",
       "artists": [
@@ -1328,6 +1509,29 @@
       "status": null,
       "description": "",
       "url": "https://music.163.com/#/album?id=415182089"
+    },
+    {
+      "id": 616553200,
+      "name": "Kuwento sa Kapehan: Jazz Coffee and Reading Music",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 20,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p4.music.126.net/azHSR-Fr1QXiFayf7YEdkA==/109951174487994273.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616553200"
     },
     {
       "id": 415609828,
@@ -1695,6 +1899,29 @@
       "url": "https://music.163.com/#/album?id=616502490"
     },
     {
+      "id": 616534475,
+      "name": "Between the Pages: Easy Listening Jazz",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 20,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p4.music.126.net/WSjzmB-fe3ePEow1OeRzDg==/109951174487716980.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616534475"
+    },
+    {
       "id": 414057966,
       "name": "Best Christmas Tracks 2027",
       "artists": [
@@ -1741,6 +1968,29 @@
       "url": "https://music.163.com/#/album?id=616503372"
     },
     {
+      "id": 616552117,
+      "name": "Bawat Pahina: Jazz Music for Reading",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 20,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p3.music.126.net/hcarayN_M6kLK2jWADoKYw==/109951174487997576.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616552117"
+    },
+    {
       "id": 616375330,
       "name": "Bad enough",
       "artists": [
@@ -1756,12 +2006,58 @@
       "publish_date": "2026-12-19",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/d4DnTYnqJ6ZsSkF3Mm_9Mg==/109951174482561091.jpg",
+      "pic_url": "https://p4.music.126.net/d4DnTYnqJ6ZsSkF3Mm_9Mg==/109951174482561091.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=616375330"
+    },
+    {
+      "id": 616554804,
+      "name": "Aral, Kape, Ulit",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 20,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p4.music.126.net/_Zmqv0cLGMphHtiZY8YTtQ==/109951174488037156.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616554804"
+    },
+    {
+      "id": 616553090,
+      "name": "Aral Mode",
+      "artists": [
+        {
+          "id": "21138",
+          "name": "V.A."
+        }
+      ],
+      "artist_names": [
+        "V.A."
+      ],
+      "publish_time": 1797609600000,
+      "publish_date": "2026-12-19",
+      "size": 20,
+      "company": "UME - Global Clearing House",
+      "pic_url": "https://p3.music.126.net/n5CVZbA2qSPqNlTSUMa6dQ==/109951174488004896.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616553090"
     },
     {
       "id": 413092703,
