@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T03:57:00.975588+08:00",
-  "count": 46,
+  "generated_at": "2026-12-20T07:22:35.622176+08:00",
+  "count": 47,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -154,10 +154,12 @@
         "V.A.",
         "华语群星"
       ],
-      "queries_ok": 9,
-      "search_candidates": 746,
+      "queries_ok": 8,
+      "search_candidates": 645,
       "verified_target_count": 16,
-      "errors": []
+      "errors": [
+        "华语群星: /search 请求失败：/search GET/POST 405"
+      ]
     },
     "reference_candidate_pool": {
       "artists": 2286,
@@ -170,26 +172,49 @@
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1797708452.001981,
+        "saved_at": 1797720743.0812235,
         "source": "live"
       },
       "relations": 88507,
       "new_album_candidates": 65,
-      "unique_albums": 40414,
-      "detail_success": 40413,
+      "unique_albums": 40413,
+      "detail_success": 40412,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1255,
+      "date_hit_albums": 1254,
       "verify_artists": 686,
       "owned_failures": 0,
       "external_hits": 483,
-      "new_release_hits": 107,
+      "new_release_hits": 108,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 46
+    "unique_album_count": 47
   },
   "albums": [
+    {
+      "id": 616651879,
+      "name": "雨你的友情",
+      "artists": [
+        {
+          "id": "99543512",
+          "name": "段落雪"
+        }
+      ],
+      "artist_names": [
+        "段落雪"
+      ],
+      "publish_time": 1797696000000,
+      "publish_date": "2026-12-20",
+      "size": 2,
+      "company": "",
+      "pic_url": "https://p4.music.126.net/Us4SpJmY_3GeRo4GcgAh4g==/109951174494702956.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=616651879"
+    },
     {
       "id": 616524356,
       "name": "虹の空",
@@ -359,7 +384,7 @@
       "publish_date": "2026-12-20",
       "size": 14,
       "company": "INDEcompany",
-      "pic_url": "https://p4.music.126.net/4moVUpsCMn89oCIn_Jnfzw==/109951174476626547.jpg",
+      "pic_url": "https://p3.music.126.net/4moVUpsCMn89oCIn_Jnfzw==/109951174476626547.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -681,7 +706,7 @@
       "publish_date": "2026-12-20",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/dSbuvwHSv7Q63G6MxNporw==/109951174477193308.jpg",
+      "pic_url": "https://p4.music.126.net/dSbuvwHSv7Q63G6MxNporw==/109951174477193308.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1134,7 +1159,7 @@
       "publish_date": "2026-12-20",
       "size": 10,
       "company": "纳吉音 Negia Entertainment",
-      "pic_url": "https://p3.music.126.net/NtNjvjS2wm6rNLGL1HOmbA==/109951174276269202.jpg",
+      "pic_url": "https://p4.music.126.net/NtNjvjS2wm6rNLGL1HOmbA==/109951174276269202.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -1162,7 +1187,7 @@
       "publish_date": "2026-12-20",
       "size": 10,
       "company": "Create Capital",
-      "pic_url": "https://p3.music.126.net/B7JIkNNeBHByx0d0q6ktGw==/109951174481255740.jpg",
+      "pic_url": "https://p4.music.126.net/B7JIkNNeBHByx0d0q6ktGw==/109951174481255740.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
