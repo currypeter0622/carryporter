@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T06:31:14.282119+08:00",
-  "count": 67,
+  "generated_at": "2026-12-30T09:45:42.190736+08:00",
+  "count": 68,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -154,10 +154,12 @@
         "V.A.",
         "华语群星"
       ],
-      "queries_ok": 9,
-      "search_candidates": 736,
+      "queries_ok": 8,
+      "search_candidates": 640,
       "verified_target_count": 9,
-      "errors": []
+      "errors": [
+        "华语群星: /search 请求失败：/search GET/POST 405"
+      ]
     },
     "reference_candidate_pool": {
       "artists": 2300,
@@ -170,24 +172,24 @@
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1798581619.3027859,
+        "saved_at": 1798593369.3825727,
         "source": "live"
       },
       "relations": 89207,
-      "new_album_candidates": 64,
+      "new_album_candidates": 65,
       "unique_albums": 40660,
       "detail_success": 40659,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1323,
+      "date_hit_albums": 1324,
       "verify_artists": 753,
       "owned_failures": 0,
-      "external_hits": 513,
-      "new_release_hits": 87,
+      "external_hits": 514,
+      "new_release_hits": 88,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 67
+    "unique_album_count": 68
   },
   "albums": [
     {
@@ -206,7 +208,7 @@
       "publish_date": "2026-12-30",
       "size": 12,
       "company": "诚利千代",
-      "pic_url": "https://p3.music.126.net/nU798OaK-O6FMSbQDEP2Eg==/109951174551479690.jpg",
+      "pic_url": "https://p4.music.126.net/nU798OaK-O6FMSbQDEP2Eg==/109951174551479690.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -418,7 +420,7 @@
       "publish_date": "2026-12-30",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/1E5H6Jj2I7boBNlvGiNR0w==/109951174556345655.jpg",
+      "pic_url": "https://p4.music.126.net/1E5H6Jj2I7boBNlvGiNR0w==/109951174556345655.jpg",
       "sub_type": "",
       "type": "Single",
       "status": 1,
@@ -464,7 +466,7 @@
       "publish_date": "2026-12-30",
       "size": 2,
       "company": "有音有乐",
-      "pic_url": "https://p3.music.126.net/x-hlkVvTIbJbIDtNGg4YOw==/109951174525266528.jpg",
+      "pic_url": "https://p4.music.126.net/x-hlkVvTIbJbIDtNGg4YOw==/109951174525266528.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -556,7 +558,7 @@
       "publish_date": "2026-12-30",
       "size": 1,
       "company": "相信音乐",
-      "pic_url": "https://p3.music.126.net/oTxIgzjJVHIxmAW-KoPtdw==/109951174549141925.jpg",
+      "pic_url": "https://p4.music.126.net/oTxIgzjJVHIxmAW-KoPtdw==/109951174549141925.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -653,7 +655,7 @@
       "publish_date": "2026-12-30",
       "size": 20,
       "company": "发现梦想",
-      "pic_url": "https://p3.music.126.net/T9bMu40Do_wLkGEvZzBrhQ==/109951174477143281.jpg",
+      "pic_url": "https://p4.music.126.net/T9bMu40Do_wLkGEvZzBrhQ==/109951174477143281.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -699,7 +701,7 @@
       "publish_date": "2026-12-30",
       "size": 1,
       "company": "海蝶音乐",
-      "pic_url": "https://p3.music.126.net/UGuVFxlsaFAIJkT3T5JkVw==/109951174525970767.jpg",
+      "pic_url": "https://p4.music.126.net/UGuVFxlsaFAIJkT3T5JkVw==/109951174525970767.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -985,6 +987,29 @@
       "url": "https://music.163.com/#/album?id=413757401"
     },
     {
+      "id": 618413626,
+      "name": "Turbulence",
+      "artists": [
+        {
+          "id": "55748821",
+          "name": "YA_BOI_MAX1221"
+        }
+      ],
+      "artist_names": [
+        "YA_BOI_MAX1221"
+      ],
+      "publish_time": 1798560000000,
+      "publish_date": "2026-12-30",
+      "size": 1,
+      "company": "Ya_boi_max1221",
+      "pic_url": "https://p4.music.126.net/ssrADB84PmU5lpdom51S-A==/109951174560014129.jpg",
+      "sub_type": "录音室版",
+      "type": "Single",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=618413626"
+    },
+    {
       "id": 617911318,
       "name": "Truesoul Presents: 2026 (Extended Mixes)",
       "artists": [
@@ -1138,7 +1163,7 @@
       "publish_date": "2026-12-30",
       "size": 1,
       "company": "StreetVoice/落夢地",
-      "pic_url": "https://p3.music.126.net/koq6qSkN7FFOoRV0fOPbJA==/109951174502254744.jpg",
+      "pic_url": "https://p4.music.126.net/koq6qSkN7FFOoRV0fOPbJA==/109951174502254744.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1520,7 +1545,7 @@
       "publish_date": "2026-12-30",
       "size": 9,
       "company": "AWDR/LR2",
-      "pic_url": "https://p4.music.126.net/bcHgFQl9hNqvCpdgvD3Vgw==/109951174517355568.jpg",
+      "pic_url": "https://p3.music.126.net/bcHgFQl9hNqvCpdgvD3Vgw==/109951174517355568.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -1668,7 +1693,7 @@
       "publish_date": "2026-12-30",
       "size": 1,
       "company": "太合音乐集团",
-      "pic_url": "https://p3.music.126.net/qZoHY9EF4Z2W7ROX9RVFTw==/109951174555115138.jpg",
+      "pic_url": "https://p4.music.126.net/qZoHY9EF4Z2W7ROX9RVFTw==/109951174555115138.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1806,7 +1831,7 @@
       "publish_date": "2026-12-30",
       "size": 1,
       "company": "滚石唱片",
-      "pic_url": "https://p4.music.126.net/dsoAEd07bSitsgncDIAo_A==/109951174512661198.jpg",
+      "pic_url": "https://p3.music.126.net/dsoAEd07bSitsgncDIAo_A==/109951174512661198.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
