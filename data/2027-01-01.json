@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T06:17:44.244587+08:00",
-  "count": 142,
+  "generated_at": "2027-01-01T09:47:56.896464+08:00",
+  "count": 145,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -13,7 +13,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 56,
+        "target_count": 58,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -27,7 +27,7 @@
         "page_size": 30,
         "reported_total": 500,
         "final_offset": 510,
-        "target_count": 31,
+        "target_count": 33,
         "short_pages": 0,
         "repeated_pages": 0,
         "complete_scan": true,
@@ -99,7 +99,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 25,
+        "target_count": 27,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -157,7 +157,9 @@
       "queries_ok": 9,
       "search_candidates": 729,
       "verified_target_count": 22,
-      "errors": []
+      "errors": [
+        "华语群星: /search 请求失败：/search GET/POST 405"
+      ]
     },
     "reference_candidate_pool": {
       "artists": 2304,
@@ -170,26 +172,54 @@
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1798753286.9537938,
+        "saved_at": 1798766180.2920806,
         "source": "live"
       },
       "relations": 89393,
-      "new_album_candidates": 111,
-      "unique_albums": 40690,
-      "detail_success": 40689,
+      "new_album_candidates": 113,
+      "unique_albums": 40686,
+      "detail_success": 40685,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1344,
-      "verify_artists": 766,
+      "date_hit_albums": 1346,
+      "verify_artists": 767,
       "owned_failures": 0,
       "external_hits": 504,
-      "new_release_hits": 155,
+      "new_release_hits": 157,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 142
+    "unique_album_count": 145
   },
   "albums": [
+    {
+      "id": 618478230,
+      "name": "丙午丁未 中",
+      "artists": [
+        {
+          "id": 2515,
+          "name": "窦唯"
+        },
+        {
+          "id": 33154502,
+          "name": "朝简"
+        }
+      ],
+      "artist_names": [
+        "窦唯",
+        "朝简"
+      ],
+      "publish_time": 1798765200000,
+      "publish_date": "2027-01-01",
+      "size": 4,
+      "company": "北京窦唯音乐工作室",
+      "pic_url": "https://p4.music.126.net/KQM1gcxfwdwKSAtPd0YbIA==/109951174561538382.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=618478230"
+    },
     {
       "id": 414654350,
       "name": "风华",
@@ -229,7 +259,7 @@
       "publish_date": "2027-01-01",
       "size": 11,
       "company": "StreetVoice",
-      "pic_url": "https://p3.music.126.net/QqyQuymS4WPqL0UQESe36g==/109951174483105786.jpg",
+      "pic_url": "https://p4.music.126.net/QqyQuymS4WPqL0UQESe36g==/109951174483105786.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -303,7 +333,7 @@
       "publish_date": "2027-01-01",
       "size": 1,
       "company": "",
-      "pic_url": "https://p4.music.126.net/wkCDz04WgSjkDeL1cecmUA==/109951174549038174.jpg",
+      "pic_url": "https://p3.music.126.net/wkCDz04WgSjkDeL1cecmUA==/109951174549038174.jpg",
       "sub_type": "",
       "type": "Single",
       "status": 1,
@@ -372,7 +402,7 @@
       "publish_date": "2027-01-01",
       "size": 10,
       "company": "",
-      "pic_url": "https://p3.music.126.net/mBJ2APWNR0OzwunfxlqvWQ==/109951174471700454.jpg",
+      "pic_url": "https://p4.music.126.net/mBJ2APWNR0OzwunfxlqvWQ==/109951174471700454.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -436,7 +466,7 @@
       "publish_date": "2027-01-01",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/gM6I7eKj_8GBbL5MgV1PTg==/109951174569031191.jpg",
+      "pic_url": "https://p4.music.126.net/gM6I7eKj_8GBbL5MgV1PTg==/109951174569031191.jpg",
       "sub_type": "",
       "type": "Single",
       "status": 1,
@@ -660,7 +690,7 @@
       "publish_date": "2027-01-01",
       "size": 1,
       "company": "",
-      "pic_url": "https://p4.music.126.net/u-YUO28OAQtvgXNsE00k0g==/109951174566634632.jpg",
+      "pic_url": "https://p3.music.126.net/u-YUO28OAQtvgXNsE00k0g==/109951174566634632.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -712,6 +742,29 @@
       "status": 1,
       "description": "",
       "url": "https://music.163.com/#/album?id=617274585"
+    },
+    {
+      "id": 618271070,
+      "name": "猫城记摘录 壹",
+      "artists": [
+        {
+          "id": 57374158,
+          "name": "十月婴孩"
+        }
+      ],
+      "artist_names": [
+        "十月婴孩"
+      ],
+      "publish_time": 1798732800000,
+      "publish_date": "2027-01-01",
+      "size": 3,
+      "company": "十月婴孩器乐组",
+      "pic_url": "https://p4.music.126.net/Hzh6dcJUS-weiTkKDrT0TQ==/109951174555926523.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": 1,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=618271070"
     },
     {
       "id": 617133851,
@@ -872,7 +925,7 @@
       "publish_date": "2027-01-01",
       "size": 2,
       "company": "猛犸文化",
-      "pic_url": "https://p4.music.126.net/XKAt_Sp2D3myEaKpjqfQDA==/109951174549414922.jpg",
+      "pic_url": "https://p3.music.126.net/XKAt_Sp2D3myEaKpjqfQDA==/109951174549414922.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1015,7 +1068,7 @@
       "publish_date": "2027-01-01",
       "size": 2,
       "company": "独立发行",
-      "pic_url": "https://p3.music.126.net/_M2unfNagxl18axynKYXSg==/109951174556368427.jpg",
+      "pic_url": "https://p4.music.126.net/_M2unfNagxl18axynKYXSg==/109951174556368427.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1061,7 +1114,7 @@
       "publish_date": "2027-01-01",
       "size": 3,
       "company": "南京冰曲文化有限公司",
-      "pic_url": "https://p4.music.126.net/2eNfQxLkdGVyRTNwaiX57A==/109951174560322362.jpg",
+      "pic_url": "https://p3.music.126.net/2eNfQxLkdGVyRTNwaiX57A==/109951174560322362.jpg",
       "sub_type": "录音室版",
       "type": "EP",
       "status": 1,
@@ -1132,7 +1185,7 @@
       "publish_date": "2027-01-01",
       "size": 2,
       "company": "宇歌风行",
-      "pic_url": "https://p3.music.126.net/D0jQ9hcDhIZVn_rq_xMz1Q==/109951174555758870.jpg",
+      "pic_url": "https://p4.music.126.net/D0jQ9hcDhIZVn_rq_xMz1Q==/109951174555758870.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1178,7 +1231,7 @@
       "publish_date": "2027-01-01",
       "size": 2,
       "company": "StreetVoice/R.C.M MUSIC",
-      "pic_url": "https://p3.music.126.net/Ct2XNvsihFQuw8-vYl350w==/109951174556165189.jpg",
+      "pic_url": "https://p4.music.126.net/Ct2XNvsihFQuw8-vYl350w==/109951174556165189.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1224,7 +1277,7 @@
       "publish_date": "2027-01-01",
       "size": 1,
       "company": "MIRAI records",
-      "pic_url": "https://p3.music.126.net/-J_PrUiDOi01SjRaH3dCdg==/109951174523461700.jpg",
+      "pic_url": "https://p4.music.126.net/-J_PrUiDOi01SjRaH3dCdg==/109951174523461700.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1454,7 +1507,7 @@
       "publish_date": "2027-01-01",
       "size": 2,
       "company": "bilibili",
-      "pic_url": "https://p4.music.126.net/ijKy4UxMLl9f40BkNnCcwQ==/109951174556315670.jpg",
+      "pic_url": "https://p3.music.126.net/ijKy4UxMLl9f40BkNnCcwQ==/109951174556315670.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1477,7 +1530,7 @@
       "publish_date": "2027-01-01",
       "size": 1,
       "company": "",
-      "pic_url": "https://p4.music.126.net/NdM5tVnEzgcoS6AZJFXJzg==/109951174566498413.jpg",
+      "pic_url": "https://p3.music.126.net/NdM5tVnEzgcoS6AZJFXJzg==/109951174566498413.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -1523,7 +1576,7 @@
       "publish_date": "2027-01-01",
       "size": 1,
       "company": "",
-      "pic_url": "https://p4.music.126.net/uTLe7xn0vwiX930G2qYhkg==/109951174525667562.jpg",
+      "pic_url": "https://p3.music.126.net/uTLe7xn0vwiX930G2qYhkg==/109951174525667562.jpg",
       "sub_type": "",
       "type": "专辑",
       "status": 1,
@@ -1776,7 +1829,7 @@
       "publish_date": "2027-01-01",
       "size": 1,
       "company": "undermount records",
-      "pic_url": "https://p4.music.126.net/JpOerjSjYNhonNNJ8pO7fw==/109951174512517141.jpg",
+      "pic_url": "https://p3.music.126.net/JpOerjSjYNhonNNJ8pO7fw==/109951174512517141.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -2250,8 +2303,8 @@
       "publish_time": 1798732800000,
       "publish_date": "2027-01-01",
       "size": 1,
-      "company": "",
-      "pic_url": "https://p4.music.126.net/FQyMh6VLZ3jex5qIQN-zWA==/109951174529343201.jpg",
+      "company": "Hydrometeor",
+      "pic_url": "https://p3.music.126.net/FQyMh6VLZ3jex5qIQN-zWA==/109951174529343201.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -2538,7 +2591,7 @@
       "publish_time": 1798732800000,
       "publish_date": "2027-01-01",
       "size": 25,
-      "company": "",
+      "company": "Otherform",
       "pic_url": "https://p4.music.126.net/hgOOqJUOgezFrmzcrWIy-A==/109951174526063805.jpg",
       "sub_type": "录音室版",
       "type": "精选集",
@@ -2782,6 +2835,29 @@
       "url": "https://music.163.com/#/album?id=407187503"
     },
     {
+      "id": 618769078,
+      "name": "MVP",
+      "artists": [
+        {
+          "id": "13045131",
+          "name": "Jasko"
+        }
+      ],
+      "artist_names": [
+        "Jasko"
+      ],
+      "publish_time": 1798732800000,
+      "publish_date": "2027-01-01",
+      "size": 4,
+      "company": "JASKO",
+      "pic_url": "https://p3.music.126.net/YAXI4PHoT3bD3uds2M5wAA==/109951174572319351.jpg",
+      "sub_type": "录音室版",
+      "type": "EP",
+      "status": null,
+      "description": "",
+      "url": "https://music.163.com/#/album?id=618769078"
+    },
+    {
       "id": 618459231,
       "name": "LOV3(Remix)",
       "artists": [
@@ -2950,7 +3026,7 @@
       "publish_date": "2027-01-01",
       "size": 1,
       "company": "Create Capital",
-      "pic_url": "https://p4.music.126.net/pz2PPMwGAxe-Uf6jQTi7GA==/109951174480988527.jpg",
+      "pic_url": "https://p3.music.126.net/pz2PPMwGAxe-Uf6jQTi7GA==/109951174480988527.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
@@ -2973,7 +3049,7 @@
       "publish_date": "2027-01-01",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/dgsRsAkjp5NYa6dYIZAHcQ==/109951174564050732.jpg",
+      "pic_url": "https://p4.music.126.net/dgsRsAkjp5NYa6dYIZAHcQ==/109951174564050732.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": null,
@@ -3192,7 +3268,7 @@
       "publish_date": "2027-01-01",
       "size": 10,
       "company": "Create Capital",
-      "pic_url": "https://p3.music.126.net/6ibRMxdT9tZjM31ZQ_0s5g==/109951174553660988.jpg",
+      "pic_url": "https://p4.music.126.net/6ibRMxdT9tZjM31ZQ_0s5g==/109951174553660988.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
@@ -3668,7 +3744,7 @@
       "publish_date": "2027-01-01",
       "size": 80,
       "company": "华纳音乐",
-      "pic_url": "https://p3.music.126.net/y-IQJREpDrE0roBpMPitiQ==/109951174555896342.jpg",
+      "pic_url": "https://p4.music.126.net/y-IQJREpDrE0roBpMPitiQ==/109951174555896342.jpg",
       "sub_type": "录音室版",
       "type": "专辑",
       "status": 1,
