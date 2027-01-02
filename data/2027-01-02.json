@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T06:22:47.680522+08:00",
-  "count": 66,
+  "generated_at": "2027-01-02T09:47:45.021705+08:00",
+  "count": 67,
   "scan": {
     "mode": "full",
     "complete_scan": false,
@@ -99,7 +99,7 @@
         "page_size": 30,
         "reported_total": null,
         "final_offset": 30,
-        "target_count": 6,
+        "target_count": 7,
         "repeated_pages": 1,
         "complete_scan": false,
         "incomplete_reason": "offset=30 返回重复页，分页可能未生效"
@@ -154,10 +154,12 @@
         "V.A.",
         "华语群星"
       ],
-      "queries_ok": 9,
-      "search_candidates": 731,
+      "queries_ok": 8,
+      "search_candidates": 629,
       "verified_target_count": 13,
-      "errors": []
+      "errors": [
+        "华语群星: /search 请求失败：/search GET/POST 405"
+      ]
     },
     "reference_candidate_pool": {
       "artists": 2306,
@@ -170,26 +172,54 @@
         "complete_confirmed": true,
         "had_repeat": false,
         "error": null,
-        "saved_at": 1798840531.386133,
+        "saved_at": 1798852184.6390913,
         "source": "live"
       },
       "relations": 89511,
-      "new_album_candidates": 98,
-      "unique_albums": 40737,
-      "detail_success": 40736,
+      "new_album_candidates": 99,
+      "unique_albums": 40739,
+      "detail_success": 40738,
       "detail_errors": 1,
       "detail_mismatch": 0,
-      "date_hit_albums": 1236,
+      "date_hit_albums": 1237,
       "verify_artists": 723,
       "owned_failures": 0,
       "external_hits": 475,
-      "new_release_hits": 151,
+      "new_release_hits": 152,
       "complete_candidate_pool": true,
       "artist_failures": 0
     },
-    "unique_album_count": 66
+    "unique_album_count": 67
   },
   "albums": [
+    {
+      "id": 618466711,
+      "name": "丙午丁未 下",
+      "artists": [
+        {
+          "id": 2515,
+          "name": "窦唯"
+        },
+        {
+          "id": 33154502,
+          "name": "朝简"
+        }
+      ],
+      "artist_names": [
+        "窦唯",
+        "朝简"
+      ],
+      "publish_time": 1798851600000,
+      "publish_date": "2027-01-02",
+      "size": 3,
+      "company": "北京窦唯音乐工作室",
+      "pic_url": "http://p4.music.126.net/KOL9ppj93CmE3hQhwnHpgQ==/109951174561530016.jpg",
+      "sub_type": "录音室版",
+      "type": "专辑",
+      "status": 1,
+      "description": "朝简“2027年初跨年篇 下”\n\n制作人：窦唯\n母带处理：陈林\n\n1. 南征赋【西晋·陆云】\n氛围电音：陈林\n人声：窦唯\n\n2. 梦赋【东汉·王延寿】\n氛围电音：陈林\n低音电阮：何锋\n吹管：寒朝\n人声：窦唯\n\n3. 小雪赋（声乐版）【唐·林滋】\n氛围吉它：文大可\n合成器/人声：窦唯\n\n录音时间地点：2026年北京 \n制作时间地点：2026年上海 \n鸣谢：上海上和园“吾中录音室”杨子江先生及其团队！",
+      "url": "https://music.163.com/#/album?id=618466711"
+    },
     {
       "id": 617322775,
       "name": "风流",
@@ -206,7 +236,7 @@
       "publish_date": "2027-01-02",
       "size": 11,
       "company": "",
-      "pic_url": "https://p3.music.126.net/blvCi2bhH2aI3Vl-zMOexA==/109951174514052481.jpg",
+      "pic_url": "https://p4.music.126.net/blvCi2bhH2aI3Vl-zMOexA==/109951174514052481.jpg",
       "sub_type": "",
       "type": "专辑",
       "status": 1,
@@ -359,7 +389,7 @@
       "publish_date": "2027-01-02",
       "size": 1,
       "company": "",
-      "pic_url": "https://p3.music.126.net/lA0hgDvGDb7rXHITwDOvjA==/109951174566646624.jpg",
+      "pic_url": "https://p4.music.126.net/lA0hgDvGDb7rXHITwDOvjA==/109951174566646624.jpg",
       "sub_type": "",
       "type": "专辑",
       "status": 1,
@@ -420,7 +450,7 @@
       "publish_date": "2027-01-02",
       "size": 1,
       "company": "AllFun Music",
-      "pic_url": "https://p4.music.126.net/g1FtsKn4RcNH5Kuq2jl34A==/109951174547961743.jpg",
+      "pic_url": "https://p3.music.126.net/g1FtsKn4RcNH5Kuq2jl34A==/109951174547961743.jpg",
       "sub_type": "录音室版",
       "type": "Single",
       "status": 1,
